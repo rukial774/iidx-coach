@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-11-30",
-  "generatedAt": "2026-11-30T11:11:56.511938+00:00",
+  "snapshotAsOf": "2026-12-01",
+  "generatedAt": "2026-11-30T19:21:11.093593+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -1219,12 +1219,12 @@
       "title": "れとりば！",
       "difficulty": "A",
       "level": 9,
-      "lamp": "EASY",
-      "ex_score": "1420",
-      "pgreat": "555",
-      "great": "310",
+      "lamp": "HARD_UNVERIFIED",
+      "ex_score": "1559",
+      "pgreat": "644",
+      "great": "271",
       "dj_level": "A",
-      "bestExScore": 1420
+      "bestExScore": 1559
     },
     {
       "title": "オーバーライド",
@@ -1839,8 +1839,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1320",
-      "pgreat": "494",
-      "great": "332",
+      "pgreat": "476",
+      "great": "368",
       "dj_level": "B",
       "bestExScore": 1320
     },
@@ -2045,8 +2045,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1555",
-      "pgreat": "578",
-      "great": "399",
+      "pgreat": "576",
+      "great": "403",
       "dj_level": "B",
       "bestExScore": 1555
     },
@@ -2078,8 +2078,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1563",
-      "pgreat": "567",
-      "great": "429",
+      "pgreat": "602",
+      "great": "359",
       "dj_level": "A",
       "bestExScore": 1563
     },
@@ -2100,8 +2100,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1500",
-      "pgreat": "554",
-      "great": "392",
+      "pgreat": "565",
+      "great": "370",
       "dj_level": "B",
       "bestExScore": 1500
     },
@@ -2365,8 +2365,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1396",
-      "pgreat": "535",
-      "great": "326",
+      "pgreat": "514",
+      "great": "368",
       "dj_level": "B",
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1396
@@ -2633,8 +2633,8 @@
       "level": 10,
       "lamp": "FAILED",
       "ex_score": "1424",
-      "pgreat": "520",
-      "great": "384",
+      "pgreat": "515",
+      "great": "394",
       "dj_level": "C",
       "bestExScore": 1424
     },
@@ -2774,8 +2774,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1462",
-      "pgreat": "537",
-      "great": "388",
+      "pgreat": "586",
+      "great": "290",
       "dj_level": "B",
       "bestExScore": 1462
     },
@@ -3036,8 +3036,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1052",
-      "pgreat": "366",
-      "great": "320",
+      "pgreat": "355",
+      "great": "342",
       "dj_level": "C",
       "bestExScore": 1052
     },
@@ -3050,8 +3050,8 @@
       "pgreat": "486",
       "great": "360",
       "dj_level": "C",
-      "bestExScore": 1332,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1332
     },
     {
       "title": "Cyber Force -DJ Yoshitaka Remix-",
@@ -3062,8 +3062,8 @@
       "pgreat": "542",
       "great": "422",
       "dj_level": "B",
-      "bestExScore": 1506,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1506
     },
     {
       "title": "DAYDREAMER",
@@ -3171,11 +3171,11 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1276",
-      "pgreat": "462",
-      "great": "352",
+      "pgreat": "461",
+      "great": "354",
       "dj_level": "B",
-      "bestExScore": 1276,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1276
     },
     {
       "title": "Daisuke",
@@ -3249,8 +3249,8 @@
       "level": 10,
       "lamp": "FAILED",
       "ex_score": "1104",
-      "pgreat": "395",
-      "great": "314",
+      "pgreat": "413",
+      "great": "278",
       "dj_level": "C",
       "bestExScore": 1104
     },
@@ -3298,6 +3298,18 @@
       "great": "309",
       "dj_level": "C",
       "bestExScore": 1195
+    },
+    {
+      "title": "Drastic Dramatic",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1426",
+      "pgreat": "534",
+      "great": "358",
+      "dj_level": "B",
+      "bestExScore": 1426,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "Dreaming Dream",
@@ -3485,8 +3497,8 @@
       "pgreat": "684",
       "great": "403",
       "dj_level": "A",
-      "bestExScore": 1771,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1771
     },
     {
       "title": "Explorer feat. ぷにぷに電機",
@@ -3686,6 +3698,18 @@
       "bestExScore": 1374
     },
     {
+      "title": "FlyAway",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1163",
+      "pgreat": "416",
+      "great": "331",
+      "dj_level": "C",
+      "bestExScore": 1163,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "Flying Castle",
       "difficulty": "H",
       "level": 10,
@@ -3880,8 +3904,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1357",
-      "pgreat": "485",
-      "great": "387",
+      "pgreat": "481",
+      "great": "395",
       "dj_level": "C",
       "bestExScore": 1357
     },
@@ -4069,8 +4093,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1385",
-      "pgreat": "509",
-      "great": "367",
+      "pgreat": "521",
+      "great": "343",
       "dj_level": "B",
       "bestExScore": 1385
     },
@@ -4140,6 +4164,18 @@
       "great": "310",
       "dj_level": "C",
       "bestExScore": 1128
+    },
+    {
+      "title": "Hydrogen Blueback",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1341",
+      "pgreat": "475",
+      "great": "391",
+      "dj_level": "B",
+      "bestExScore": 1341,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "Hypersonik",
@@ -4272,6 +4308,18 @@
       "pgreat": "591",
       "great": "383",
       "dj_level": "B",
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1565
+    },
+    {
+      "title": "JUSTICE/GUILTY feat. Nana Takahashi & 709sec.",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1565",
+      "pgreat": "556",
+      "great": "453",
+      "dj_level": "B",
       "bestExScore": 1565,
       "baselineLamp": "UNKNOWN"
     },
@@ -4340,6 +4388,18 @@
       "great": "446",
       "dj_level": "B",
       "bestExScore": 1518
+    },
+    {
+      "title": "L'amour et la liberte",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1174",
+      "pgreat": "427",
+      "great": "320",
+      "dj_level": "B",
+      "bestExScore": 1174,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "LADS",
@@ -4483,8 +4543,8 @@
       "pgreat": "457",
       "great": "273",
       "dj_level": "B",
-      "bestExScore": 1187,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1187
     },
     {
       "title": "Leaving...",
@@ -4634,8 +4694,8 @@
       "pgreat": "503",
       "great": "370",
       "dj_level": "B",
-      "bestExScore": 1376,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1376
     },
     {
       "title": "MAX LOVE",
@@ -4654,8 +4714,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1381",
-      "pgreat": "513",
-      "great": "355",
+      "pgreat": "505",
+      "great": "371",
       "dj_level": "B",
       "bestExScore": 1381
     },
@@ -4829,8 +4889,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1248",
-      "pgreat": "455",
-      "great": "338",
+      "pgreat": "466",
+      "great": "316",
       "dj_level": "B",
       "baselineLamp": "NOPLAY",
       "bestExScore": 1248,
@@ -4879,8 +4939,8 @@
       "pgreat": "320",
       "great": "293",
       "dj_level": "C",
-      "bestExScore": 933,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 933
     },
     {
       "title": "Music is The Answer",
@@ -4928,8 +4988,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1606",
-      "pgreat": "602",
-      "great": "402",
+      "pgreat": "614",
+      "great": "378",
       "dj_level": "B",
       "bestExScore": 1606,
       "bestMissCount": 45,
@@ -5240,6 +5300,18 @@
       "bestExScore": 1509
     },
     {
+      "title": "Out of Control",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1343",
+      "pgreat": "475",
+      "great": "393",
+      "dj_level": "B",
+      "bestExScore": 1343,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "PALETTE",
       "difficulty": "A",
       "level": 10,
@@ -5323,6 +5395,17 @@
       "bestExScore": 1358
     },
     {
+      "title": "Peaktime Booster",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "FAILED",
+      "ex_score": "1083",
+      "pgreat": "374",
+      "great": "335",
+      "dj_level": "B",
+      "bestExScore": 1083
+    },
+    {
       "title": "Phoenix",
       "difficulty": "A",
       "level": 10,
@@ -5331,8 +5414,8 @@
       "pgreat": "479",
       "great": "370",
       "dj_level": "C",
-      "bestExScore": 1328,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1328
     },
     {
       "title": "Piano Samurai",
@@ -5369,6 +5452,17 @@
       "bestExScore": 1664
     },
     {
+      "title": "Plan 8",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "FAILED",
+      "ex_score": "1372",
+      "pgreat": "493",
+      "great": "386",
+      "dj_level": "B",
+      "bestExScore": 1372
+    },
+    {
       "title": "Plazma",
       "difficulty": "A",
       "level": 10,
@@ -5377,8 +5471,8 @@
       "pgreat": "429",
       "great": "290",
       "dj_level": "B",
-      "bestExScore": 1148,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1148
     },
     {
       "title": "Power of Love",
@@ -5425,7 +5519,19 @@
       "pgreat": "607",
       "great": "384",
       "dj_level": "B",
-      "bestExScore": 1598,
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1598
+    },
+    {
+      "title": "QQQ",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1269",
+      "pgreat": "394",
+      "great": "481",
+      "dj_level": "B",
+      "bestExScore": 1269,
       "baselineLamp": "UNKNOWN"
     },
     {
@@ -5656,8 +5762,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1564",
-      "pgreat": "572",
-      "great": "420",
+      "pgreat": "592",
+      "great": "380",
       "dj_level": "B",
       "bestExScore": 1564,
       "bestMissCount": 46,
@@ -5775,6 +5881,18 @@
       "great": "249",
       "dj_level": "B",
       "bestExScore": 1001
+    },
+    {
+      "title": "SEQUENCE CAT",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1173",
+      "pgreat": "406",
+      "great": "361",
+      "dj_level": "C",
+      "bestExScore": 1173,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "SHINING☆DANCE",
@@ -5956,6 +6074,18 @@
       "bestExScore": 0
     },
     {
+      "title": "Sephirot",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1328",
+      "pgreat": "467",
+      "great": "394",
+      "dj_level": "B",
+      "bestExScore": 1328,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "Session 9 -Chronicles-",
       "difficulty": "H",
       "level": 10,
@@ -5994,8 +6124,8 @@
       "level": 10,
       "lamp": "FAILED",
       "ex_score": "1405",
-      "pgreat": "505",
-      "great": "395",
+      "pgreat": "514",
+      "great": "377",
       "dj_level": "C",
       "bestExScore": 1405
     },
@@ -6008,8 +6138,8 @@
       "pgreat": "436",
       "great": "301",
       "dj_level": "B",
-      "bestExScore": 1173,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1173
     },
     {
       "title": "Shooting Star",
@@ -6064,8 +6194,8 @@
       "pgreat": "549",
       "great": "355",
       "dj_level": "B",
-      "bestExScore": 1453,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1453
     },
     {
       "title": "Sky High",
@@ -6089,6 +6219,18 @@
       "dj_level": "B",
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1514
+    },
+    {
+      "title": "Smashing Wedge",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1368",
+      "pgreat": "506",
+      "great": "356",
+      "dj_level": "B",
+      "bestExScore": 1368,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "Snakey Kung-fu",
@@ -6210,8 +6352,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1577",
-      "pgreat": "561",
-      "great": "455",
+      "pgreat": "598",
+      "great": "381",
       "dj_level": "B",
       "bestExScore": 1577
     },
@@ -6298,8 +6440,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1363",
-      "pgreat": "487",
-      "great": "389",
+      "pgreat": "506",
+      "great": "351",
       "dj_level": "B",
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1363
@@ -6424,8 +6566,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1295",
-      "pgreat": "464",
-      "great": "367",
+      "pgreat": "486",
+      "great": "323",
       "dj_level": "B",
       "bestExScore": 1295
     },
@@ -6508,8 +6650,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1573",
-      "pgreat": "561",
-      "great": "451",
+      "pgreat": "589",
+      "great": "395",
       "dj_level": "B",
       "bestExScore": 1573,
       "bestMissCount": 44,
@@ -6657,8 +6799,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1205",
-      "pgreat": "433",
-      "great": "339",
+      "pgreat": "413",
+      "great": "379",
       "dj_level": "C",
       "baselineLamp": "FAILED",
       "bestExScore": 1205,
@@ -6689,8 +6831,8 @@
       "pgreat": "594",
       "great": "408",
       "dj_level": "B",
-      "bestExScore": 1596,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1596
     },
     {
       "title": "Turii ～Panta rhei～",
@@ -6819,8 +6961,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1510",
-      "pgreat": "569",
-      "great": "372",
+      "pgreat": "589",
+      "great": "332",
       "dj_level": "B",
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1510
@@ -6928,8 +7070,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1210",
-      "pgreat": "426",
-      "great": "358",
+      "pgreat": "413",
+      "great": "384",
       "dj_level": "C",
       "bestExScore": 1210
     },
@@ -7050,8 +7192,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1494",
-      "pgreat": "542",
-      "great": "410",
+      "pgreat": "574",
+      "great": "346",
       "dj_level": "B",
       "bestExScore": 1494
     },
@@ -7111,13 +7253,25 @@
       "bestExScore": 996
     },
     {
+      "title": "ZERO-ONE",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1186",
+      "pgreat": "420",
+      "great": "346",
+      "dj_level": "C",
+      "bestExScore": 1186,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "ZEROIN ON THE LIGHT",
       "difficulty": "A",
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1750",
-      "pgreat": "650",
-      "great": "450",
+      "pgreat": "679",
+      "great": "392",
       "dj_level": "B",
       "bestExScore": 1750
     },
@@ -7312,6 +7466,18 @@
       "bestExScore": 1117
     },
     {
+      "title": "e-motion 2003 -romantic extra-",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1117",
+      "pgreat": "432",
+      "great": "253",
+      "dj_level": "B",
+      "bestExScore": 1117,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "end of world",
       "difficulty": "A",
       "level": 10,
@@ -7361,8 +7527,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1350",
-      "pgreat": "496",
-      "great": "358",
+      "pgreat": "503",
+      "great": "344",
       "dj_level": "B",
       "bestExScore": 1350
     },
@@ -7419,8 +7585,8 @@
       "pgreat": "478",
       "great": "333",
       "dj_level": "B",
-      "bestExScore": 1289,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1289
     },
     {
       "title": "innocent revolver",
@@ -7486,6 +7652,18 @@
       "great": "316",
       "dj_level": "B",
       "bestExScore": 1350
+    },
+    {
+      "title": "neu",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1374",
+      "pgreat": "525",
+      "great": "324",
+      "dj_level": "B",
+      "bestExScore": 1374,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "oratio",
@@ -7764,8 +7942,8 @@
       "pgreat": "528",
       "great": "327",
       "dj_level": "B",
-      "bestExScore": 1383,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1383
     },
     {
       "title": "■□模様",
@@ -7967,8 +8145,8 @@
       "level": 10,
       "lamp": "FAILED",
       "ex_score": "1221",
-      "pgreat": "429",
-      "great": "363",
+      "pgreat": "441",
+      "great": "339",
       "dj_level": "B",
       "bestExScore": 1221
     },
@@ -8191,8 +8369,8 @@
       "pgreat": "532",
       "great": "361",
       "dj_level": "B",
-      "bestExScore": 1425,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1425
     },
     {
       "title": "グラナダの風",
@@ -8267,8 +8445,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1325",
-      "pgreat": "467",
-      "great": "391",
+      "pgreat": "485",
+      "great": "355",
       "dj_level": "B",
       "bestExScore": 1325
     },
@@ -8323,8 +8501,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1275",
-      "pgreat": "462",
-      "great": "351",
+      "pgreat": "474",
+      "great": "327",
       "dj_level": "B",
       "bestExScore": 1275
     },
@@ -8477,8 +8655,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1456",
-      "pgreat": "549",
-      "great": "358",
+      "pgreat": "551",
+      "great": "354",
       "dj_level": "B",
       "bestExScore": 1456
     },
@@ -8712,8 +8890,8 @@
       "pgreat": "490",
       "great": "379",
       "dj_level": "B",
-      "bestExScore": 1359,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1359
     },
     {
       "title": "即席！脳直★ミュージックシステム",
@@ -8743,8 +8921,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1726",
-      "pgreat": "661",
-      "great": "404",
+      "pgreat": "663",
+      "great": "400",
       "dj_level": "B",
       "bestExScore": 1726
     },
@@ -8787,8 +8965,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1563",
-      "pgreat": "584",
-      "great": "395",
+      "pgreat": "568",
+      "great": "427",
       "dj_level": "B",
       "bestExScore": 1563
     },
@@ -8798,8 +8976,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1255",
-      "pgreat": "441",
-      "great": "373",
+      "pgreat": "450",
+      "great": "355",
       "dj_level": "B",
       "bestExScore": 1255
     },
@@ -8879,8 +9057,8 @@
       "pgreat": "460",
       "great": "318",
       "dj_level": "B",
-      "bestExScore": 1238,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1238
     },
     {
       "title": "山岡晃の「クイズ！家事都合！」",
@@ -8988,8 +9166,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1624",
-      "pgreat": "622",
-      "great": "380",
+      "pgreat": "619",
+      "great": "386",
       "dj_level": "B",
       "bestExScore": 1624
     },
@@ -9160,8 +9338,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1332",
-      "pgreat": "486",
-      "great": "360",
+      "pgreat": "505",
+      "great": "322",
       "dj_level": "B",
       "bestExScore": 1332
     },
@@ -9175,6 +9353,18 @@
       "great": "382",
       "dj_level": "B",
       "bestExScore": 1608
+    },
+    {
+      "title": "梅雪夜",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1441",
+      "pgreat": "566",
+      "great": "309",
+      "dj_level": "B",
+      "bestExScore": 1441,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "楽園追放",
@@ -9204,8 +9394,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1383",
-      "pgreat": "521",
-      "great": "341",
+      "pgreat": "504",
+      "great": "375",
       "dj_level": "B",
       "bestExScore": 1383
     },
@@ -9259,8 +9449,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1215",
-      "pgreat": "438",
-      "great": "339",
+      "pgreat": "432",
+      "great": "351",
       "dj_level": "B",
       "bestExScore": 1215
     },
@@ -9284,8 +9474,8 @@
       "pgreat": "527",
       "great": "352",
       "dj_level": "B",
-      "bestExScore": 1406,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1406
     },
     {
       "title": "深愛のリグレット",
@@ -9307,8 +9497,8 @@
       "pgreat": "648",
       "great": "460",
       "dj_level": "B",
-      "bestExScore": 1756,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1756
     },
     {
       "title": "灼熱 Lost Summer Dayz",
@@ -9316,8 +9506,8 @@
       "level": 10,
       "lamp": "FAILED",
       "ex_score": "1068",
-      "pgreat": "383",
-      "great": "302",
+      "pgreat": "362",
+      "great": "344",
       "dj_level": "C",
       "bestExScore": 1068
     },
@@ -9416,8 +9606,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1433",
-      "pgreat": "528",
-      "great": "377",
+      "pgreat": "549",
+      "great": "335",
       "dj_level": "B",
       "bestExScore": 1433
     },
@@ -9475,8 +9665,8 @@
       "pgreat": "481",
       "great": "360",
       "dj_level": "B",
-      "bestExScore": 1322,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1322
     },
     {
       "title": "罠",
@@ -9634,8 +9824,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1315",
-      "pgreat": "474",
-      "great": "367",
+      "pgreat": "488",
+      "great": "339",
       "dj_level": "B",
       "bestExScore": 1315
     },
@@ -9645,8 +9835,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1373",
-      "pgreat": "510",
-      "great": "353",
+      "pgreat": "498",
+      "great": "377",
       "dj_level": "B",
       "bestExScore": 1373
     },
@@ -9822,8 +10012,8 @@
       "level": 10,
       "lamp": "EASY",
       "ex_score": "1288",
-      "pgreat": "483",
-      "great": "322",
+      "pgreat": "480",
+      "great": "328",
       "dj_level": "B",
       "bestExScore": 1288
     },
@@ -9945,6 +10135,17 @@
       "bestExScore": 1688
     },
     {
+      "title": "Anisakis -somatic mutation type\"Forza\"-",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1688",
+      "pgreat": "624",
+      "great": "440",
+      "dj_level": "B",
+      "bestExScore": 1688
+    },
+    {
       "title": "Aurora",
       "difficulty": "A",
       "level": 11,
@@ -10004,8 +10205,8 @@
       "pgreat": "471",
       "great": "402",
       "dj_level": "C",
-      "bestExScore": 1344,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1344
     },
     {
       "title": "Blaze it UP!",
@@ -10072,8 +10273,8 @@
       "pgreat": "499",
       "great": "408",
       "dj_level": "C",
-      "bestExScore": 1406,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1406
     },
     {
       "title": "CaptivAte～浄化～",
@@ -10209,8 +10410,8 @@
       "pgreat": "755",
       "great": "422",
       "dj_level": "B",
-      "bestExScore": 1932,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1932
     },
     {
       "title": "Empire State Glory",
@@ -10330,6 +10531,17 @@
       "bestExScore": 1795
     },
     {
+      "title": "GIGA RAID",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1400",
+      "pgreat": "534",
+      "great": "332",
+      "dj_level": "B",
+      "bestExScore": 1400
+    },
+    {
       "title": "Get Higher",
       "difficulty": "A",
       "level": 11,
@@ -10378,6 +10590,17 @@
       "great": "405",
       "dj_level": "C",
       "bestExScore": 1521
+    },
+    {
+      "title": "Halfway of promise",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1014",
+      "pgreat": "354",
+      "great": "306",
+      "dj_level": "C",
+      "bestExScore": 1014
     },
     {
       "title": "Harmony and Lovely",
@@ -10521,11 +10744,11 @@
       "difficulty": "A",
       "level": 11,
       "lamp": "FAILED",
-      "ex_score": "1318",
-      "pgreat": "483",
-      "great": "352",
+      "ex_score": "1354",
+      "pgreat": "495",
+      "great": "364",
       "dj_level": "B",
-      "bestExScore": 1318
+      "bestExScore": 1354
     },
     {
       "title": "Love Is Eternity",
@@ -10787,6 +11010,18 @@
       "bestExScore": 1577
     },
     {
+      "title": "Quick Silver",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "EASY",
+      "ex_score": "1437",
+      "pgreat": "516",
+      "great": "405",
+      "dj_level": "C",
+      "bestExScore": 1437,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "RAVE SYNDROME",
       "difficulty": "A",
       "level": 11,
@@ -10885,8 +11120,8 @@
       "pgreat": "545",
       "great": "387",
       "dj_level": "C",
-      "bestExScore": 1477,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1477
     },
     {
       "title": "SOLID WYVERN",
@@ -11011,8 +11246,8 @@
       "pgreat": "422",
       "great": "303",
       "dj_level": "C",
-      "bestExScore": 1147,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1147
     },
     {
       "title": "Spark Rush",
@@ -11151,8 +11386,8 @@
       "pgreat": "615",
       "great": "443",
       "dj_level": "B",
-      "bestExScore": 1673,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1673
     },
     {
       "title": "Ventriloquist",
@@ -11181,11 +11416,11 @@
       "difficulty": "A",
       "level": 11,
       "lamp": "FAILED",
-      "ex_score": "1574",
-      "pgreat": "542",
-      "great": "490",
-      "dj_level": "C",
-      "bestExScore": 1574
+      "ex_score": "1694",
+      "pgreat": "632",
+      "great": "430",
+      "dj_level": "B",
+      "bestExScore": 1694
     },
     {
       "title": "Wanna Party?",
@@ -11259,8 +11494,8 @@
       "pgreat": "544",
       "great": "430",
       "dj_level": "C",
-      "bestExScore": 1518,
-      "baselineLamp": "UNKNOWN"
+      "baselineLamp": "UNKNOWN",
+      "bestExScore": 1518
     },
     {
       "title": "quasar",
@@ -11391,6 +11626,17 @@
       "bestExScore": 1294
     },
     {
+      "title": "めうめうぺったんたん！！ (ZAQUVA Remix)",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1697",
+      "pgreat": "648",
+      "great": "401",
+      "dj_level": "B",
+      "bestExScore": 1697
+    },
+    {
       "title": "オーバーライド",
       "difficulty": "A",
       "level": 11,
@@ -11400,6 +11646,17 @@
       "great": "487",
       "dj_level": "B",
       "bestExScore": 1935
+    },
+    {
+      "title": "セロトニン",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1189",
+      "pgreat": "414",
+      "great": "361",
+      "dj_level": "C",
+      "bestExScore": 1189
     },
     {
       "title": "タンポポ",
@@ -17922,6 +18179,342 @@
       "pgreat": 544,
       "great": 430,
       "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261201-ca42cc24cf51",
+      "title": "れとりば！",
+      "difficulty": "A",
+      "level": 9,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "HARD",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.095931+00:00",
+      "previousLamp": "EASY",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-01 確認）",
+      "memo": "直前の公開スナップショットから EASY → HARD を 2026-12-01 に確認。プレー日は未確定。",
+      "exScore": 1559,
+      "pgreat": 644,
+      "great": 271,
+      "djLevel": "A"
+    },
+    {
+      "id": "eamu-lamp-20261201-1400a32fe677",
+      "title": "Drastic Dramatic",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096068+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1426,
+      "pgreat": 534,
+      "great": 358,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-f2dcd264f65c",
+      "title": "FlyAway",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096112+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1163,
+      "pgreat": 416,
+      "great": 331,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261201-b7d30d539ef9",
+      "title": "Hydrogen Blueback",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096153+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1341,
+      "pgreat": 475,
+      "great": 391,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-23fb496f9610",
+      "title": "JUSTICE/GUILTY feat. Nana Takahashi & 709sec.",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096180+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1565,
+      "pgreat": 556,
+      "great": 453,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-9ba2864df240",
+      "title": "L'amour et la liberte",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096202+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1174,
+      "pgreat": 427,
+      "great": 320,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-a4a9b403bd14",
+      "title": "Out of Control",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096252+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1343,
+      "pgreat": 475,
+      "great": 393,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-363838519468",
+      "title": "QQQ",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096278+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1269,
+      "pgreat": 394,
+      "great": 481,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-c18a90c9b511",
+      "title": "SEQUENCE CAT",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096326+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1173,
+      "pgreat": 406,
+      "great": 361,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261201-de74a7d3bde9",
+      "title": "Sephirot",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096353+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1328,
+      "pgreat": 467,
+      "great": 394,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-f893f51a1360",
+      "title": "Smashing Wedge",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096378+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1368,
+      "pgreat": 506,
+      "great": 356,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-7a727d151f91",
+      "title": "ZERO-ONE",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096432+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1186,
+      "pgreat": 420,
+      "great": 346,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261201-ff4f32fb78bf",
+      "title": "e-motion 2003 -romantic extra-",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096467+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1117,
+      "pgreat": 432,
+      "great": 253,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-b77573c247c7",
+      "title": "neu",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096498+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1374,
+      "pgreat": 525,
+      "great": 324,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-fe6dc7551c9f",
+      "title": "梅雪夜",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096628+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1441,
+      "pgreat": 566,
+      "great": 309,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261201-09ba330148e4",
+      "title": "Quick Silver",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-01",
+      "knownAsOf": "2026-12-01",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-11-30T19:21:11.096703+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-01 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-01 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1437,
+      "pgreat": 516,
+      "great": 405,
+      "djLevel": "C"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -18037,5 +18630,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-11-30.6dfd78c97c9f"
+  "dataVersion": "2026-12-01.19a5c0922901"
 }
