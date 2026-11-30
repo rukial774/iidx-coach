@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "snapshotAsOf": "2026-11-30",
-  "generatedAt": "2026-11-29T19:04:10.749092+00:00",
+  "generatedAt": "2026-11-30T11:11:56.511938+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -18024,7 +18024,18 @@
       "scratchNotes": 3913,
       "totalNotes": 68943,
       "source": "筐体マイアクティビティ（基本データ）"
+    },
+    {
+      "date": "2026-11-30",
+      "plays": 24,
+      "playTime": "0:50:14",
+      "clearUpdates": 14,
+      "scoreUpdates": 27,
+      "keyNotes": 24320,
+      "scratchNotes": 2055,
+      "totalNotes": 26375,
+      "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-11-30.157a38c495ff"
+  "dataVersion": "2026-11-30.6dfd78c97c9f"
 }
