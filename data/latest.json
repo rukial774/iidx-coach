@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "snapshotAsOf": "2026-12-02",
-  "generatedAt": "2026-12-01T18:57:31.357193+00:00",
+  "generatedAt": "2026-12-01T22:20:53.604941+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -11039,6 +11039,18 @@
       "notesSource": "TexTage / BEMANIWiki 2nd（撮影リザルトはレベル表示が欠けていたため公式ノーツ数で補完・コーチ確認済み）"
     },
     {
+      "title": "RED ZONE",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "EASY",
+      "ex_score": "1269",
+      "pgreat": "457",
+      "great": "355",
+      "dj_level": "C",
+      "bestExScore": 1269,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "RESONATE 1794",
       "difficulty": "A",
       "level": 11,
@@ -18620,6 +18632,27 @@
       "pgreat": 511,
       "great": 315,
       "djLevel": "B"
+    },
+    {
+      "id": "eamu-lamp-20261202-817f9e4bed10",
+      "title": "RED ZONE",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-02",
+      "knownAsOf": "2026-12-02",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-01T22:20:53.607052+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-02 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-02 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1269,
+      "pgreat": 457,
+      "great": 355,
+      "djLevel": "C"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -18746,5 +18779,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-02.843ad50e68dc"
+  "dataVersion": "2026-12-02.e451b785af60"
 }
