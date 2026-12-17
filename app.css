@@ -6,3 +6,22 @@
 .photo-head{display:flex;gap:12px;align-items:center}.photo-thumb{width:104px;height:78px;object-fit:contain;background:#070e1b;border:1px solid var(--line);border-radius:10px;flex-shrink:0}.photo-candidates{display:flex;flex-direction:column;gap:7px;margin-top:10px;align-items:stretch}.photo-candidates .btn{justify-content:flex-start;flex-wrap:wrap;text-align:left;overflow-wrap:anywhere}.photo-card .songtitle{font-size:12px}.photo-card input[type=date],.photo-card input[type=time]{max-width:100%;font-size:12px;padding-left:7px;padding-right:5px}.photo-card .fields{gap:11px}.photo-card .field>span{font-size:10px}.photo-card .ocr-low input,.photo-card .ocr-low select{border-color:#b68847}.photo-card .ocr-low>span{color:var(--yellow)}.photo-warnings{margin:15px 0}.photo-card .check{margin-bottom:12px}.crop-box{background:#080e19;border:1px solid var(--line);border-radius:12px;padding:10px;margin:14px 0}.crop-box canvas{width:100%;height:auto;display:block;touch-action:none;margin:12px 0;border-radius:6px;cursor:crosshair}.photo-raw{font:11px ui-monospace,monospace;min-height:170px}.photo-card input[type=range]{padding:3px}.photo-card [data-photo-field=title]{font-size:12px}.photo-card .fields>.field:first-child:has([data-photo-field=title]){grid-column:1/-1}
 
 .photo-editor{border:0;padding:0;margin:0;min-width:0}.photo-editor:disabled{opacity:.55}
+
+/* Lamp list view (replaced the growth view, 2026-12-17). */
+.lamp-group{margin-bottom:18px}
+.lamp-group-head{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 2px;background:var(--bg);font-weight:700;font-size:15px}
+.lamp-group-head small{color:var(--muted);font-weight:400;font-size:11px}
+.lamp-item{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--lamp);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.lamp-item.focus{outline:2px solid var(--cyan)}
+.lamp-lv{display:flex;flex-direction:column;align-items:center;gap:4px}
+.lamp-num{font-size:22px;font-weight:800;line-height:1}
+.tier-badge{font-size:10px;border:1px solid var(--line);border-radius:6px;padding:1px 5px;color:var(--muted);white-space:nowrap}
+.lamp-main{min-width:0}
+.lamp-right{display:grid;grid-template-columns:auto auto auto;gap:12px;text-align:right;align-items:start}
+.lamp-col{display:flex;flex-direction:column;align-items:flex-end}
+.lamp-col>span{font-size:9px;letter-spacing:.08em;color:var(--muted)}
+.lamp-col b{font-size:15px;line-height:1.25}
+.lamp-col small{font-size:10px;color:var(--muted)}
+.lamp-col.grade b{font-size:18px}
+.lamp-name{font-size:10px;font-weight:700;letter-spacing:.04em}
+@media(max-width:500px){.lamp-item{grid-template-columns:36px minmax(0,1fr) auto;gap:8px;padding:9px 10px}.lamp-right{gap:8px}.lamp-col b{font-size:13px}.lamp-num{font-size:19px}}
