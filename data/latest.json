@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-12-21",
-  "generatedAt": "2026-12-20T18:54:27.950129+00:00",
+  "snapshotAsOf": "2026-12-22",
+  "generatedAt": "2026-12-21T18:25:39.465127+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -14241,7 +14241,8 @@
       "dj_level": "C",
       "bestExScore": 1130,
       "bestMissCount": 91,
-      "lastMissCount": 91
+      "lastMissCount": 91,
+      "artist": "LEGO STUDIO"
     },
     {
       "title": "Little Little Princess",
@@ -14254,7 +14255,8 @@
       "dj_level": "B",
       "bestExScore": 1792,
       "bestMissCount": 94,
-      "lastMissCount": 94
+      "lastMissCount": 94,
+      "artist": "SHRINE 418"
     },
     {
       "title": "Logic Board",
@@ -14267,7 +14269,8 @@
       "dj_level": "B",
       "bestExScore": 1366,
       "bestMissCount": 109,
-      "lastMissCount": 109
+      "lastMissCount": 109,
+      "artist": "dj nagureo"
     },
     {
       "title": "Lost Souls",
@@ -14281,7 +14284,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1281,
       "bestMissCount": 77,
-      "lastMissCount": 77
+      "lastMissCount": 77,
+      "artist": "BEMANI Sound Team \"SYUNN\""
     },
     {
       "title": "Love Is Eternity",
@@ -14297,7 +14301,8 @@
       "lastExScore": 1320,
       "lastMissCount": 71,
       "notes": 1215,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "kors k"
     },
     {
       "title": "Lucy",
@@ -14314,7 +14319,8 @@
       "lastMissCount": 84,
       "lastPlayedAt": "2026-11-18T20:28:42+09:00",
       "notes": 1167,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "ELE BLOCK"
     },
     {
       "title": "MINT",
@@ -14327,7 +14333,8 @@
       "dj_level": "C",
       "bestExScore": 1146,
       "bestMissCount": 121,
-      "lastMissCount": 121
+      "lastMissCount": 121,
+      "artist": "SLAKE"
     },
     {
       "title": "MIRACLE MEETS",
@@ -14340,7 +14347,8 @@
       "dj_level": "B",
       "bestExScore": 1397,
       "bestMissCount": 84,
-      "lastMissCount": 84
+      "lastMissCount": 84,
+      "artist": "Lucky Vacuum"
     },
     {
       "title": "NEW SENSATION -もう、あなたしか見えない-",
@@ -14354,7 +14362,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1559,
       "bestMissCount": 125,
-      "lastMissCount": 125
+      "lastMissCount": 125,
+      "artist": "SUPER HEROINE 彩香-AYAKA-"
     },
     {
       "title": "Nemophila",
@@ -14368,7 +14377,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1518,
       "bestMissCount": 89,
-      "lastMissCount": 89
+      "lastMissCount": 89,
+      "artist": "TAN1CHU"
     },
     {
       "title": "No Limit 2 dAnce feat. 大山愛未",
@@ -14381,7 +14391,8 @@
       "dj_level": "B",
       "bestExScore": 1370,
       "bestMissCount": 102,
-      "lastMissCount": 102
+      "lastMissCount": 102,
+      "artist": "Y&Co."
     },
     {
       "title": "No Tears",
@@ -14395,7 +14406,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1495,
       "bestMissCount": 97,
-      "lastMissCount": 97
+      "lastMissCount": 97,
+      "artist": "RoughSketch feat. Aikapin"
     },
     {
       "title": "No.13",
@@ -14408,7 +14420,8 @@
       "dj_level": "C",
       "bestExScore": 1620,
       "bestMissCount": 203,
-      "lastMissCount": 203
+      "lastMissCount": 203,
+      "artist": "TAKA respect for J.S.B."
     },
     {
       "title": "Nothing but Theory",
@@ -14425,7 +14438,8 @@
       "lastMissCount": 89,
       "lastPlayedAt": "2026-11-19T18:27:56+09:00",
       "notes": 1438,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "lapix"
     },
     {
       "title": "OVER VOLTAGE",
@@ -14439,7 +14453,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1364,
       "bestMissCount": 123,
-      "lastMissCount": 123
+      "lastMissCount": 123,
+      "artist": "Yuta Imai"
     },
     {
       "title": "Onyx",
@@ -14452,7 +14467,8 @@
       "dj_level": "C",
       "bestExScore": 1313,
       "bestMissCount": 136,
-      "lastMissCount": 136
+      "lastMissCount": 136,
+      "artist": "BEMANI Sound Team \"HuΣeR\""
     },
     {
       "title": "Override",
@@ -14469,7 +14485,8 @@
       "lastMissCount": 102,
       "lastPlayedAt": "2026-11-18T20:38:00+09:00",
       "notes": 1471,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "Nhato"
     },
     {
       "title": "PAPAYAPA BASS",
@@ -14486,7 +14503,8 @@
       "lastMissCount": 111,
       "lastPlayedAt": "2026-11-19T18:14:59+09:00",
       "notes": 1428,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "かめりあ feat. ななひら"
     },
     {
       "title": "PENDUAL TALISMAN",
@@ -14503,7 +14521,8 @@
       "lastMissCount": 95,
       "lastPlayedAt": "2026-11-14T14:50:46+09:00",
       "notes": 1314,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "猫叉L.E.D.Master"
     },
     {
       "title": "PILGRIM",
@@ -14516,7 +14535,8 @@
       "dj_level": "C",
       "bestExScore": 1506,
       "bestMissCount": 94,
-      "lastMissCount": 94
+      "lastMissCount": 94,
+      "artist": "crayvxn"
     },
     {
       "title": "Pharaoh",
@@ -14529,7 +14549,8 @@
       "dj_level": "C",
       "bestExScore": 1314,
       "bestMissCount": 114,
-      "lastMissCount": 114
+      "lastMissCount": 114,
+      "artist": "劇団レコード"
     },
     {
       "title": "Plea Per Phase",
@@ -14542,7 +14563,8 @@
       "dj_level": "C",
       "bestExScore": 1519,
       "bestMissCount": 116,
-      "lastMissCount": 116
+      "lastMissCount": 116,
+      "artist": "Feryquitous"
     },
     {
       "title": "PopなEDEN",
@@ -14555,7 +14577,8 @@
       "dj_level": "B",
       "bestExScore": 1397,
       "bestMissCount": 60,
-      "lastMissCount": 60
+      "lastMissCount": 60,
+      "artist": "YASUHIRO(康寛) feat. 橘田ほのか"
     },
     {
       "title": "Pout",
@@ -14569,7 +14592,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1591,
       "bestMissCount": 135,
-      "lastMissCount": 135
+      "lastMissCount": 135,
+      "artist": "BEMANI Sound Team \"SYUNN\""
     },
     {
       "title": "Programmed Genom",
@@ -14582,7 +14606,8 @@
       "dj_level": "C",
       "bestExScore": 1340,
       "bestMissCount": 80,
-      "lastMissCount": 80
+      "lastMissCount": 80,
+      "artist": "kors k"
     },
     {
       "title": "Programmed World",
@@ -14595,7 +14620,8 @@
       "dj_level": "C",
       "bestExScore": 1162,
       "bestMissCount": 99,
-      "lastMissCount": 99
+      "lastMissCount": 99,
+      "artist": "kors k as StripE"
     },
     {
       "title": "Psychedelic Intelligence",
@@ -14608,7 +14634,8 @@
       "dj_level": "C",
       "bestExScore": 1577,
       "bestMissCount": 75,
-      "lastMissCount": 75
+      "lastMissCount": 75,
+      "artist": "BEMANI Sound Team \"Sota Fujimori\""
     },
     {
       "title": "Quick Silver",
@@ -14622,7 +14649,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1437,
       "bestMissCount": 107,
-      "lastMissCount": 107
+      "lastMissCount": 107,
+      "artist": "Mystic Moon"
     },
     {
       "title": "R5",
@@ -14636,7 +14664,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 946,
       "bestMissCount": 66,
-      "lastMissCount": 66
+      "lastMissCount": 66,
+      "artist": "tigerYAMATO with ultrabeatbox"
     },
     {
       "title": "RAVE SYNDROME",
@@ -14653,7 +14682,8 @@
       "lastMissCount": 74,
       "lastPlayedAt": "2026-11-20T19:14:20+09:00",
       "notes": 1402,
-      "notesSource": "TexTage / BEMANIWiki 2nd（撮影リザルトはレベル表示が欠けていたため公式ノーツ数で補完・コーチ確認済み）"
+      "notesSource": "TexTage / BEMANIWiki 2nd（撮影リザルトはレベル表示が欠けていたため公式ノーツ数で補完・コーチ確認済み）",
+      "artist": "Yuta Imai"
     },
     {
       "title": "RED ZONE",
@@ -14695,7 +14725,8 @@
       "dj_level": "C",
       "bestExScore": 970,
       "bestMissCount": 96,
-      "lastMissCount": 96
+      "lastMissCount": 96,
+      "artist": "ric Remixed by DJ YOSHITAKA"
     },
     {
       "title": "Raspberry Potion (feat.あれたん & ぎゃるのしん☆)",
@@ -14709,7 +14740,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1415,
       "bestMissCount": 82,
-      "lastMissCount": 82
+      "lastMissCount": 82,
+      "artist": "Tatsunoshin & 藍良あれれ"
     },
     {
       "title": "Realize Maze",
@@ -14740,7 +14772,8 @@
       "lastMissCount": 110,
       "lastPlayedAt": "2026-11-18T21:22:49+09:00",
       "notes": 1352,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "BEMANI Sound Team \"HuΣeR\""
     },
     {
       "title": "Rock Da House",
@@ -14753,7 +14786,8 @@
       "dj_level": "B",
       "bestExScore": 1322,
       "bestMissCount": 71,
-      "lastMissCount": 71
+      "lastMissCount": 71,
+      "artist": "M-Project fw. GUHROOVY"
     },
     {
       "title": "Romanticが止まらない",
@@ -15435,7 +15469,8 @@
       "dj_level": "B",
       "bestExScore": 1460,
       "bestMissCount": 55,
-      "lastMissCount": 55
+      "lastMissCount": 55,
+      "artist": "猫叉Master"
     },
     {
       "title": "murmur twins",
@@ -15463,7 +15498,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1518,
       "bestMissCount": 114,
-      "lastMissCount": 114
+      "lastMissCount": 114,
+      "artist": "YUC'e"
     },
     {
       "title": "naughty girl@Queen's Palace",
@@ -15477,7 +15513,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1038,
       "bestMissCount": 104,
-      "lastMissCount": 104
+      "lastMissCount": 104,
+      "artist": "DJ Mass MAD Izm*"
     },
     {
       "title": "quasar",
@@ -15490,7 +15527,8 @@
       "dj_level": "B",
       "bestExScore": 1345,
       "bestMissCount": 78,
-      "lastMissCount": 78
+      "lastMissCount": 78,
+      "artist": "OutPhase"
     },
     {
       "title": "rainbow flyer",
@@ -15503,7 +15541,8 @@
       "dj_level": "C",
       "bestExScore": 1111,
       "bestMissCount": 104,
-      "lastMissCount": 104
+      "lastMissCount": 104,
+      "artist": "dj TAKA"
     },
     {
       "title": "refractive index",
@@ -15516,7 +15555,8 @@
       "dj_level": "C",
       "bestExScore": 1423,
       "bestMissCount": 76,
-      "lastMissCount": 76
+      "lastMissCount": 76,
+      "artist": "Sota Fujimori"
     },
     {
       "title": "satellite020712 from \"CODED ARMS\"",
@@ -37846,6 +37886,72 @@
       "pgreat": 498,
       "great": 375,
       "djLevel": "C"
+    },
+    {
+      "id": "eamu-bp-20261222-b7761e668629",
+      "title": "MINT",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-22",
+      "knownAsOf": "2026-12-22",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-22 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 121,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-21T18:40:39.436721+00:00",
+      "exScore": 1146,
+      "pgreat": 430,
+      "great": 286,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-bp-20261222-df6c0012af12",
+      "title": "Onyx",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-22",
+      "knownAsOf": "2026-12-22",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-22 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 136,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-21T18:40:39.436786+00:00",
+      "exScore": 1313,
+      "pgreat": 490,
+      "great": 333,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-bp-20261222-a70f9fc52e79",
+      "title": "Programmed Genom",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-22",
+      "knownAsOf": "2026-12-22",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-22 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 80,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-21T18:40:39.436823+00:00",
+      "exScore": 1340,
+      "pgreat": 482,
+      "great": 376,
+      "djLevel": "C"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -38082,5 +38188,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-21.a418967ff004"
+  "dataVersion": "2026-12-22.f2c6d4334701"
 }
