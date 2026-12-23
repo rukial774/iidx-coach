@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-12-23",
-  "generatedAt": "2026-12-22T19:42:13.467598+00:00",
+  "snapshotAsOf": "2026-12-24",
+  "generatedAt": "2026-12-23T18:53:56.054213+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -91,11 +91,11 @@
       "pgreat": "421",
       "great": "350",
       "dj_level": "C",
-      "lastMissCount": 100,
-      "bestMissCount": 100,
-      "artist": "GUHROOVY",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1192,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 100,
+      "lastMissCount": 100,
+      "artist": "GUHROOVY"
     },
     {
       "title": "ALL MY TURN -このターンに、オレの全てを賭ける-",
@@ -128,11 +128,11 @@
       "pgreat": "455",
       "great": "259",
       "dj_level": "B",
-      "lastMissCount": 45,
-      "bestMissCount": 45,
-      "artist": "EeL",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1169,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 45,
+      "lastMissCount": 45,
+      "artist": "EeL"
     },
     {
       "title": "ATOMIC AGE",
@@ -199,6 +199,21 @@
       "great": "336",
       "dj_level": "C",
       "bestExScore": 1206
+    },
+    {
+      "title": "BEMANI PRO LEAGUE Theme",
+      "difficulty": "A",
+      "level": 9,
+      "lamp": "EASY",
+      "ex_score": "1125",
+      "pgreat": "412",
+      "great": "301",
+      "dj_level": "B",
+      "lastMissCount": 45,
+      "bestMissCount": 45,
+      "artist": "Sota F.",
+      "bestExScore": 1125,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "BENiZAKURA",
@@ -309,6 +324,21 @@
       "great": "314",
       "dj_level": "B",
       "bestExScore": 1384
+    },
+    {
+      "title": "Clione",
+      "difficulty": "A",
+      "level": 9,
+      "lamp": "EASY",
+      "ex_score": "1086",
+      "pgreat": "421",
+      "great": "244",
+      "dj_level": "A",
+      "lastMissCount": 23,
+      "bestMissCount": 23,
+      "artist": "kors k",
+      "bestExScore": 1086,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "Cookie Bouquets",
@@ -486,6 +516,21 @@
       "great": "314",
       "dj_level": "A",
       "bestExScore": 1382
+    },
+    {
+      "title": "First Resolution",
+      "difficulty": "A",
+      "level": 9,
+      "lamp": "EASY",
+      "ex_score": "1220",
+      "pgreat": "453",
+      "great": "314",
+      "dj_level": "B",
+      "lastMissCount": 53,
+      "bestMissCount": 53,
+      "artist": "good-cool",
+      "bestExScore": 1220,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "Flashes",
@@ -2155,11 +2200,29 @@
       "difficulty": "A",
       "level": 10,
       "lamp": "EASY",
-      "ex_score": "0",
-      "pgreat": "0",
-      "great": "0",
-      "dj_level": "-",
-      "bestExScore": 0
+      "ex_score": "1602",
+      "pgreat": "650",
+      "great": "302",
+      "dj_level": "A",
+      "bestExScore": 1602,
+      "lastMissCount": 14,
+      "bestMissCount": 14,
+      "artist": "BEMANI Sound Team \"L.E.D.-G\" feat. Tsubaki Ichimika"
+    },
+    {
+      "title": "ANEMONE",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "HARD_UNVERIFIED",
+      "ex_score": "1289",
+      "pgreat": "534",
+      "great": "221",
+      "dj_level": "AA",
+      "lastMissCount": 5,
+      "bestMissCount": 5,
+      "artist": "BEMANI Sound Team \"L.E.D.-G\" feat. Tsubaki Ichimika",
+      "bestExScore": 1289,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "AO-1",
@@ -3984,10 +4047,10 @@
       "pgreat": "234",
       "great": "221",
       "dj_level": "D",
-      "lastMissCount": 103,
+      "bestExScore": 689,
       "bestMissCount": 103,
-      "artist": "Kraken",
-      "bestExScore": 689
+      "lastMissCount": 103,
+      "artist": "Kraken"
     },
     {
       "title": "Don't be afraid myself",
@@ -4300,12 +4363,15 @@
       "title": "Ex-Otogibanashi",
       "difficulty": "A",
       "level": 10,
-      "lamp": "EASY",
-      "ex_score": "0",
-      "pgreat": "0",
-      "great": "0",
-      "dj_level": "-",
-      "bestExScore": 0
+      "lamp": "HARD_UNVERIFIED",
+      "ex_score": "1094",
+      "pgreat": "410",
+      "great": "274",
+      "dj_level": "A",
+      "bestExScore": 1094,
+      "lastMissCount": 21,
+      "bestMissCount": 21,
+      "artist": "ryo (supercell) × 青龍 × かめりあ feat. ぽん"
     },
     {
       "title": "Expanded !!",
@@ -4539,11 +4605,14 @@
       "difficulty": "A",
       "level": 10,
       "lamp": "EASY",
-      "ex_score": "0",
-      "pgreat": "0",
-      "great": "0",
-      "dj_level": "-",
-      "bestExScore": 0
+      "ex_score": "1584",
+      "pgreat": "615",
+      "great": "354",
+      "dj_level": "B",
+      "bestExScore": 1584,
+      "lastMissCount": 44,
+      "bestMissCount": 44,
+      "artist": "Remixed by BEMANI Sound Team \"Sota F.\""
     },
     {
       "title": "Fly Above -20th Anniversary Mix-",
@@ -5682,6 +5751,21 @@
       "artist": "DesQ"
     },
     {
+      "title": "KAISER PHOENIX",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1299",
+      "pgreat": "483",
+      "great": "333",
+      "dj_level": "C",
+      "lastMissCount": 91,
+      "bestMissCount": 91,
+      "artist": "96",
+      "bestExScore": 1299,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "KAMIKAZE",
       "difficulty": "A",
       "level": 10,
@@ -6075,11 +6159,11 @@
       "pgreat": "487",
       "great": "364",
       "dj_level": "B",
-      "lastMissCount": 86,
-      "bestMissCount": 86,
-      "artist": "Yamato",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1338,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 86,
+      "lastMissCount": 86,
+      "artist": "Yamato"
     },
     {
       "title": "Level One",
@@ -6442,6 +6526,21 @@
       "artist": "DJ RENA"
     },
     {
+      "title": "Megalara Garuda",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1266",
+      "pgreat": "489",
+      "great": "288",
+      "dj_level": "B",
+      "lastMissCount": 81,
+      "bestMissCount": 81,
+      "artist": "SYUNN",
+      "bestExScore": 1266,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "Mellow Diary",
       "difficulty": "A",
       "level": 10,
@@ -6508,8 +6607,8 @@
       "great": "359",
       "dj_level": "C",
       "bestExScore": 1077,
-      "lastMissCount": 83,
       "bestMissCount": 83,
+      "lastMissCount": 83,
       "artist": "らっぷびと Prod. by uno"
     },
     {
@@ -7320,11 +7419,11 @@
       "pgreat": "555",
       "great": "353",
       "dj_level": "B",
-      "lastMissCount": 48,
-      "bestMissCount": 48,
-      "artist": "BEMANI Sound Team \"猫叉Master\"",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1463,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 48,
+      "lastMissCount": 48,
+      "artist": "BEMANI Sound Team \"猫叉Master\""
     },
     {
       "title": "Papilio ulysses",
@@ -7454,8 +7553,8 @@
       "great": "305",
       "dj_level": "A",
       "bestExScore": 1449,
-      "lastMissCount": 9,
       "bestMissCount": 9,
+      "lastMissCount": 9,
       "artist": "lapix"
     },
     {
@@ -7467,11 +7566,11 @@
       "pgreat": "465",
       "great": "397",
       "dj_level": "C",
-      "lastMissCount": 55,
-      "bestMissCount": 55,
-      "artist": "kors k",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1327,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 55,
+      "lastMissCount": 55,
+      "artist": "kors k"
     },
     {
       "title": "Prohibited Props",
@@ -7788,10 +7887,10 @@
       "pgreat": "434",
       "great": "374",
       "dj_level": "C",
-      "lastMissCount": 110,
+      "bestExScore": 1242,
       "bestMissCount": 110,
-      "artist": "DJ Mass MAD Izm*",
-      "bestExScore": 1242
+      "lastMissCount": 110,
+      "artist": "DJ Mass MAD Izm*"
     },
     {
       "title": "Reflection Into the EDEN",
@@ -8258,11 +8357,14 @@
       "difficulty": "A",
       "level": 10,
       "lamp": "EASY",
-      "ex_score": "0",
-      "pgreat": "0",
-      "great": "0",
-      "dj_level": "-",
-      "bestExScore": 0
+      "ex_score": "1426",
+      "pgreat": "525",
+      "great": "376",
+      "dj_level": "B",
+      "bestExScore": 1426,
+      "lastMissCount": 36,
+      "bestMissCount": 36,
+      "artist": "ハレトキドキ"
     },
     {
       "title": "Sephirot",
@@ -10677,6 +10779,21 @@
       "bestExScore": 1047
     },
     {
+      "title": "waxing and wanding",
+      "difficulty": "H",
+      "level": 10,
+      "lamp": "EASY",
+      "ex_score": "1291",
+      "pgreat": "490",
+      "great": "311",
+      "dj_level": "B",
+      "lastMissCount": 36,
+      "bestMissCount": 36,
+      "artist": "青龍",
+      "bestExScore": 1291,
+      "baselineLamp": "UNKNOWN"
+    },
+    {
       "title": "yellow head joe",
       "difficulty": "A",
       "level": 10,
@@ -10944,8 +11061,8 @@
       "great": "323",
       "dj_level": "A",
       "bestExScore": 1639,
-      "lastMissCount": 32,
       "bestMissCount": 32,
+      "lastMissCount": 32,
       "artist": "Pizuya's Cell"
     },
     {
@@ -11402,8 +11519,8 @@
       "great": "356",
       "dj_level": "A",
       "bestExScore": 1658,
-      "lastMissCount": 19,
       "bestMissCount": 19,
+      "lastMissCount": 19,
       "artist": "ハチ"
     },
     {
@@ -12606,11 +12723,11 @@
       "pgreat": "542",
       "great": "317",
       "dj_level": "B",
-      "lastMissCount": 73,
-      "bestMissCount": 73,
-      "artist": "DJ TECHNORCH Vs. L.E.D.Light-G",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1401,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 73,
+      "lastMissCount": 73,
+      "artist": "DJ TECHNORCH Vs. L.E.D.Light-G"
     },
     {
       "title": "神っぽいな",
@@ -12622,8 +12739,8 @@
       "great": "364",
       "dj_level": "B",
       "bestExScore": 1292,
-      "lastMissCount": 45,
       "bestMissCount": 45,
+      "lastMissCount": 45,
       "artist": "Remixed by uno(IOSYS) & NUE feat. Chiyoko"
     },
     {
@@ -13176,14 +13293,14 @@
       "title": "27th style",
       "difficulty": "A",
       "level": 11,
-      "lamp": "FAILED",
+      "lamp": "EASY",
       "ex_score": "1404",
       "pgreat": "495",
       "great": "414",
       "dj_level": "C",
       "bestExScore": 1404,
-      "bestMissCount": 173,
-      "lastMissCount": 173,
+      "bestMissCount": 123,
+      "lastMissCount": 123,
       "artist": "三代目 \"dj TAKA & DAYBREAKERS\""
     },
     {
@@ -13231,6 +13348,20 @@
       "notes": 1398,
       "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
       "artist": "SOUND HOLIC feat. Nana Takahashi"
+    },
+    {
+      "title": "ANTHEM LANDING",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1398",
+      "pgreat": "488",
+      "great": "422",
+      "dj_level": "C",
+      "lastMissCount": 141,
+      "bestMissCount": 141,
+      "artist": "DJムラサメ",
+      "bestExScore": 1398
     },
     {
       "title": "ATHER",
@@ -13768,14 +13899,14 @@
       "title": "Danza Aestas",
       "difficulty": "A",
       "level": 11,
-      "lamp": "FAILED",
+      "lamp": "EASY",
       "ex_score": "1588",
       "pgreat": "587",
       "great": "414",
       "dj_level": "C",
       "bestExScore": 1588,
-      "bestMissCount": 137,
-      "lastMissCount": 137,
+      "bestMissCount": 132,
+      "lastMissCount": 132,
       "artist": "Feryquitous"
     },
     {
@@ -14267,14 +14398,14 @@
       "title": "KAMAITACHI",
       "difficulty": "A",
       "level": 11,
-      "lamp": "FAILED",
+      "lamp": "EASY",
       "ex_score": "1449",
       "pgreat": "533",
       "great": "383",
       "dj_level": "C",
       "bestExScore": 1449,
-      "bestMissCount": 136,
-      "lastMissCount": 136,
+      "bestMissCount": 108,
+      "lastMissCount": 108,
       "artist": "DJ TECHNORCH fw. GUHROOVY"
     },
     {
@@ -14942,13 +15073,13 @@
       "difficulty": "A",
       "level": 11,
       "lamp": "FAILED",
-      "ex_score": "1520",
-      "pgreat": "548",
-      "great": "424",
+      "ex_score": "1547",
+      "pgreat": "578",
+      "great": "391",
       "dj_level": "B",
-      "bestExScore": 1520,
-      "bestMissCount": 139,
-      "lastMissCount": 139,
+      "bestExScore": 1547,
+      "bestMissCount": 125,
+      "lastMissCount": 125,
       "artist": "Maozon feat. Nadia"
     },
     {
@@ -15568,7 +15699,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1575,
       "bestMissCount": 104,
-      "lastMissCount": 104
+      "lastMissCount": 104,
+      "artist": "SOUND HOLIC feat. Nana Takahashi"
     },
     {
       "title": "Ypsilon",
@@ -15596,7 +15728,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1533,
       "bestMissCount": 94,
-      "lastMissCount": 94
+      "lastMissCount": 94,
+      "artist": "ARM × BEMANI Sound Team \"U1-ASAMi\""
     },
     {
       "title": "ZENITH",
@@ -15609,7 +15742,8 @@
       "dj_level": "C",
       "bestExScore": 1564,
       "bestMissCount": 203,
-      "lastMissCount": 203
+      "lastMissCount": 203,
+      "artist": "Ashrount vs polysha"
     },
     {
       "title": "crew",
@@ -15754,11 +15888,11 @@
       "pgreat": "537",
       "great": "392",
       "dj_level": "C",
-      "lastMissCount": 125,
-      "bestMissCount": 125,
-      "artist": "猫叉Master+",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1466,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 125,
+      "lastMissCount": 125,
+      "artist": "猫叉Master+"
     },
     {
       "title": "xenon",
@@ -15785,7 +15919,8 @@
       "dj_level": "C",
       "bestExScore": 1329,
       "bestMissCount": 156,
-      "lastMissCount": 156
+      "lastMissCount": 156,
+      "artist": "Blacklolita"
     },
     {
       "title": "あるビー！ feat.ころねぽち",
@@ -15797,9 +15932,9 @@
       "great": "427",
       "dj_level": "B",
       "bestExScore": 1643,
-      "artist": "ヒゲドライバー",
+      "bestMissCount": 90,
       "lastMissCount": 90,
-      "bestMissCount": 90
+      "artist": "ヒゲドライバー"
     },
     {
       "title": "えだまめカレークッキング",
@@ -15812,7 +15947,8 @@
       "dj_level": "C",
       "bestExScore": 1189,
       "bestMissCount": 83,
-      "lastMissCount": 83
+      "lastMissCount": 83,
+      "artist": "OSTER project feat. ずんだもん ＆ 春日部つむぎ"
     },
     {
       "title": "きみのせかい",
@@ -15839,7 +15975,8 @@
       "dj_level": "B",
       "bestExScore": 1906,
       "bestMissCount": 113,
-      "lastMissCount": 113
+      "lastMissCount": 113,
+      "artist": "BEMANI Sound Team \"あさき隊\""
     },
     {
       "title": "たからもの",
@@ -15852,7 +15989,8 @@
       "dj_level": "B",
       "bestExScore": 2245,
       "bestMissCount": 154,
-      "lastMissCount": 154
+      "lastMissCount": 154,
+      "artist": "セリカ＆エリカ"
     },
     {
       "title": "ちょえちょえまぎか",
@@ -15869,7 +16007,8 @@
       "lastMissCount": 113,
       "lastPlayedAt": "2026-11-18T20:46:08+09:00",
       "notes": 1529,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "Pizuya's Cell"
     },
     {
       "title": "でんぱ どりる わんにゃー☆三",
@@ -15882,7 +16021,8 @@
       "dj_level": "B",
       "bestExScore": 1955,
       "bestMissCount": 110,
-      "lastMissCount": 110
+      "lastMissCount": 110,
+      "artist": "キノシタ feat. 重音テト"
     },
     {
       "title": "ぷろぐれっしぶ時空少女！うらしまたろ子ちゃん！",
@@ -15895,7 +16035,8 @@
       "dj_level": "C",
       "bestExScore": 1294,
       "bestMissCount": 99,
-      "lastMissCount": 99
+      "lastMissCount": 99,
+      "artist": "ARM(IOSYS) feat. 山本椛"
     },
     {
       "title": "めうめうぺったんたん！！ (ZAQUVA Remix)",
@@ -15923,7 +16064,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1936,
       "bestMissCount": 125,
-      "lastMissCount": 125
+      "lastMissCount": 125,
+      "artist": "Covered by BEMANI Sound Team \"KE!JU\" feat. Mami"
     },
     {
       "title": "オドループ",
@@ -15937,7 +16079,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1612,
       "bestMissCount": 79,
-      "lastMissCount": 79
+      "lastMissCount": 79,
+      "artist": "フレデリック"
     },
     {
       "title": "オーバーライド",
@@ -15950,7 +16093,8 @@
       "dj_level": "B",
       "bestExScore": 1935,
       "bestMissCount": 104,
-      "lastMissCount": 104
+      "lastMissCount": 104,
+      "artist": "Remixed by Pizuya's Cell"
     },
     {
       "title": "セロトニン",
@@ -15963,7 +16107,8 @@
       "dj_level": "B",
       "bestExScore": 1327,
       "bestMissCount": 105,
-      "lastMissCount": 105
+      "lastMissCount": 105,
+      "artist": "U1 overground"
     },
     {
       "title": "タンポポ",
@@ -15976,7 +16121,8 @@
       "dj_level": "B",
       "bestExScore": 1583,
       "bestMissCount": 75,
-      "lastMissCount": 75
+      "lastMissCount": 75,
+      "artist": "豚乙女"
     },
     {
       "title": "チェイスチェイスジョーカーズのうた (オニスタイルリミックス)",
@@ -15990,7 +16136,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1587,
       "bestMissCount": 116,
-      "lastMissCount": 116
+      "lastMissCount": 116,
+      "artist": "ちよこ & 一ノ瀬 月琉 Prod. by RoughSketch & NUE"
     },
     {
       "title": "デラむぅのでらっくす☆かるた ～NOTES・CHORD・PEAK編～",
@@ -16003,7 +16150,8 @@
       "dj_level": "B",
       "bestExScore": 1307,
       "bestMissCount": 62,
-      "lastMissCount": 62
+      "lastMissCount": 62,
+      "artist": "デラむぅとのらつーあーる"
     },
     {
       "title": "ハオ",
@@ -16016,7 +16164,8 @@
       "dj_level": "C",
       "bestExScore": 1529,
       "bestMissCount": 109,
-      "lastMissCount": 109
+      "lastMissCount": 109,
+      "artist": "DECO*27"
     },
     {
       "title": "ハードベース・フェスタ",
@@ -16030,7 +16179,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1490,
       "bestMissCount": 141,
-      "lastMissCount": 141
+      "lastMissCount": 141,
+      "artist": "かめりあ feat. ななひら"
     },
     {
       "title": "バ→ビ→ブ→Bomb!",
@@ -16044,20 +16194,22 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1414,
       "bestMissCount": 111,
-      "lastMissCount": 111
+      "lastMissCount": 111,
+      "artist": "ヒゲドライバー join. 新菜まこ & 松平なな"
     },
     {
       "title": "パ→ピ→プ→Yeah!",
       "difficulty": "A",
       "level": 11,
-      "lamp": "FAILED",
+      "lamp": "EASY",
       "ex_score": "1465",
       "pgreat": "553",
       "great": "359",
       "dj_level": "B",
       "bestExScore": 1465,
       "bestMissCount": 115,
-      "lastMissCount": 115
+      "lastMissCount": 115,
+      "artist": "ヒゲドライバー join. shully & Nimo"
     },
     {
       "title": "フォニイ",
@@ -16070,7 +16222,8 @@
       "dj_level": "B",
       "bestExScore": 1653,
       "bestMissCount": 81,
-      "lastMissCount": 81
+      "lastMissCount": 81,
+      "artist": "Remixed by Pizuya's Cell"
     },
     {
       "title": "マーシャル・マキシマイザー",
@@ -16083,7 +16236,8 @@
       "dj_level": "B",
       "bestExScore": 1254,
       "bestMissCount": 55,
-      "lastMissCount": 55
+      "lastMissCount": 55,
+      "artist": "Remixed by uno(IOSYS) feat. Chiyoko"
     },
     {
       "title": "ミッドナイト☆WAR",
@@ -16096,7 +16250,8 @@
       "dj_level": "B",
       "bestExScore": 1453,
       "bestMissCount": 69,
-      "lastMissCount": 69
+      "lastMissCount": 69,
+      "artist": "いちか"
     },
     {
       "title": "ミッドナイト堕天使",
@@ -16110,7 +16265,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1526,
       "bestMissCount": 96,
-      "lastMissCount": 96
+      "lastMissCount": 96,
+      "artist": "Dr.Honda"
     },
     {
       "title": "ミュージック・アワー",
@@ -16123,7 +16279,8 @@
       "dj_level": "B",
       "bestExScore": 1727,
       "bestMissCount": 108,
-      "lastMissCount": 108
+      "lastMissCount": 108,
+      "artist": "Remixed by BEMANI Sound Team \"PON\""
     },
     {
       "title": "メズマライザー",
@@ -16136,7 +16293,8 @@
       "dj_level": "B",
       "bestExScore": 1662,
       "bestMissCount": 81,
-      "lastMissCount": 81
+      "lastMissCount": 81,
+      "artist": "サツキ feat.初音ミク・重音テトSV"
     },
     {
       "title": "メテオラ-meteor-",
@@ -16161,7 +16319,8 @@
       "dj_level": "B",
       "bestExScore": 1713,
       "bestMissCount": 132,
-      "lastMissCount": 132
+      "lastMissCount": 132,
+      "artist": "ryo (supercell)"
     },
     {
       "title": "ユミル",
@@ -16174,7 +16333,8 @@
       "dj_level": "C",
       "bestExScore": 1421,
       "bestMissCount": 147,
-      "lastMissCount": 147
+      "lastMissCount": 147,
+      "artist": "MYTHOLOGIA by MLREC."
     },
     {
       "title": "ラビットホール",
@@ -16187,7 +16347,8 @@
       "dj_level": "C",
       "bestExScore": 1456,
       "bestMissCount": 101,
-      "lastMissCount": 101
+      "lastMissCount": 101,
+      "artist": "DECO*27"
     },
     {
       "title": "ランカーキラーガール",
@@ -16204,7 +16365,8 @@
       "lastMissCount": 120,
       "lastPlayedAt": "2026-11-10T19:45:46+09:00",
       "notes": 1479,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "中島由貴 × いちか"
     },
     {
       "title": "九十九ノ恋結ビ",
@@ -16217,7 +16379,8 @@
       "dj_level": "C",
       "bestExScore": 1426,
       "bestMissCount": 113,
-      "lastMissCount": 113
+      "lastMissCount": 113,
+      "artist": "irucaice feat. あやぽんず＊ (森羅万象)"
     },
     {
       "title": "仮想空間の旅人たち",
@@ -16234,7 +16397,8 @@
       "lastMissCount": 90,
       "lastPlayedAt": "2026-11-18T20:09:51+09:00",
       "notes": 1450,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "DJ MURASAME"
     },
     {
       "title": "勇者",
@@ -16247,7 +16411,8 @@
       "dj_level": "B",
       "bestExScore": 1401,
       "bestMissCount": 73,
-      "lastMissCount": 73
+      "lastMissCount": 73,
+      "artist": "Remixed by OSTER project feat. そらこ"
     },
     {
       "title": "君のハートにロックオン",
@@ -16260,7 +16425,8 @@
       "dj_level": "C",
       "bestExScore": 1412,
       "bestMissCount": 130,
-      "lastMissCount": 130
+      "lastMissCount": 130,
+      "artist": "Dr.Honda"
     },
     {
       "title": "嘆きの樹",
@@ -16273,7 +16439,8 @@
       "dj_level": "C",
       "bestExScore": 1332,
       "bestMissCount": 93,
-      "lastMissCount": 93
+      "lastMissCount": 93,
+      "artist": "金獅子"
     },
     {
       "title": "夢縁",
@@ -16286,7 +16453,8 @@
       "dj_level": "C",
       "bestExScore": 1634,
       "bestMissCount": 130,
-      "lastMissCount": 130
+      "lastMissCount": 130,
+      "artist": "xi feat. Risa Yuzuki"
     },
     {
       "title": "夢色ワンダー",
@@ -16299,7 +16467,8 @@
       "dj_level": "B",
       "bestExScore": 1987,
       "bestMissCount": 144,
-      "lastMissCount": 144
+      "lastMissCount": 144,
+      "artist": "hololive IDOL PROJECT"
     },
     {
       "title": "悪ジ狂キ",
@@ -16313,7 +16482,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1507,
       "bestMissCount": 87,
-      "lastMissCount": 87
+      "lastMissCount": 87,
+      "artist": "RoughSkreamZ feat. Fra"
     },
     {
       "title": "惑星☆ロリポップ",
@@ -16326,7 +16496,8 @@
       "dj_level": "C",
       "bestExScore": 1509,
       "bestMissCount": 172,
-      "lastMissCount": 172
+      "lastMissCount": 172,
+      "artist": "SOUND HOLIC feat. Nana Takahashi"
     },
     {
       "title": "打打打打打打打打打打",
@@ -16340,7 +16511,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1458,
       "bestMissCount": 106,
-      "lastMissCount": 106
+      "lastMissCount": 106,
+      "artist": "ヒゲドライバー join. SELEN"
     },
     {
       "title": "断罪の一花",
@@ -38734,6 +38906,392 @@
       "pgreat": 517,
       "great": 396,
       "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261224-34722d84ee26",
+      "title": "BEMANI PRO LEAGUE Theme",
+      "difficulty": "A",
+      "level": 9,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057590+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1125,
+      "pgreat": 412,
+      "great": 301,
+      "djLevel": "B",
+      "bp": 45,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-cb17f13f4328",
+      "title": "Clione",
+      "difficulty": "A",
+      "level": 9,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057651+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1086,
+      "pgreat": 421,
+      "great": 244,
+      "djLevel": "A",
+      "bp": 23,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-cef16486298a",
+      "title": "First Resolution",
+      "difficulty": "A",
+      "level": 9,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057697+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1220,
+      "pgreat": 453,
+      "great": 314,
+      "djLevel": "B",
+      "bp": 53,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-a769ad4dbcca",
+      "title": "ANEMONE",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "HARD",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057769+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1289,
+      "pgreat": 534,
+      "great": 221,
+      "djLevel": "AA",
+      "bp": 5,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-61c327b9b345",
+      "title": "Ex-Otogibanashi",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "HARD",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057845+00:00",
+      "previousLamp": "EASY",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-24 確認）",
+      "memo": "直前の公開スナップショットから EASY → HARD を 2026-12-24 に確認。プレー日は未確定。",
+      "exScore": 1094,
+      "pgreat": 410,
+      "great": 274,
+      "djLevel": "A",
+      "bp": 21,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-fea8505bd5cd",
+      "title": "KAISER PHOENIX",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057909+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1299,
+      "pgreat": 483,
+      "great": 333,
+      "djLevel": "C",
+      "bp": 91,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-fa95c2017714",
+      "title": "Megalara Garuda",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.057958+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1266,
+      "pgreat": 489,
+      "great": 288,
+      "djLevel": "B",
+      "bp": 81,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-bfc61e223ef1",
+      "title": "waxing and wanding",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.058077+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-24 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-24 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 1291,
+      "pgreat": 490,
+      "great": 311,
+      "djLevel": "B",
+      "bp": 36,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-407bd11e16ae",
+      "title": "27th style",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.058171+00:00",
+      "previousLamp": "FAILED",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-24 確認）",
+      "memo": "直前の公開スナップショットから FAILED → EASY を 2026-12-24 に確認。プレー日は未確定。",
+      "exScore": 1404,
+      "pgreat": 495,
+      "great": 414,
+      "djLevel": "C",
+      "bp": 123,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-e5e209031de2",
+      "title": "Danza Aestas",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.058220+00:00",
+      "previousLamp": "FAILED",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-24 確認）",
+      "memo": "直前の公開スナップショットから FAILED → EASY を 2026-12-24 に確認。プレー日は未確定。",
+      "exScore": 1588,
+      "pgreat": 587,
+      "great": 414,
+      "djLevel": "C",
+      "bp": 132,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-2e59ebb358f1",
+      "title": "KAMAITACHI",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.058276+00:00",
+      "previousLamp": "FAILED",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-24 確認）",
+      "memo": "直前の公開スナップショットから FAILED → EASY を 2026-12-24 に確認。プレー日は未確定。",
+      "exScore": 1449,
+      "pgreat": 533,
+      "great": 383,
+      "djLevel": "C",
+      "bp": 108,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-lamp-20261224-01b64962dc4a",
+      "title": "パ→ピ→プ→Yeah!",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-23T18:53:56.058354+00:00",
+      "previousLamp": "FAILED",
+      "dateSource": "e-amusement 譜面一覧の差分（直前スナップショットのランプ → 2026-12-24 確認）",
+      "memo": "直前の公開スナップショットから FAILED → EASY を 2026-12-24 に確認。プレー日は未確定。",
+      "exScore": 1465,
+      "pgreat": 553,
+      "great": 359,
+      "djLevel": "B",
+      "bp": 115,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-bp-20261224-8aa1402a7798",
+      "title": "たからもの",
+      "difficulty": "L",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-24 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 154,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-23T18:59:42.925997+00:00",
+      "exScore": 2245,
+      "pgreat": 854,
+      "great": 537,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-bp-20261224-868f672a4ad0",
+      "title": "セロトニン",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-24 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 105,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-23T18:59:42.926047+00:00",
+      "exScore": 1327,
+      "pgreat": 489,
+      "great": 349,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-bp-20261224-319663f1ed0b",
+      "title": "ミュージック・アワー",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-24 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 108,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-23T18:59:42.926089+00:00",
+      "exScore": 1727,
+      "pgreat": 632,
+      "great": 463,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-bp-20261224-c0c57bf2b578",
+      "title": "夢縁",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-24 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 130,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-23T18:59:42.926123+00:00",
+      "exScore": 1634,
+      "pgreat": 592,
+      "great": 450,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-bp-20261224-d8b502047320",
+      "title": "惑星☆ロリポップ",
+      "difficulty": "A",
+      "level": 11,
+      "date": "2026-12-24",
+      "knownAsOf": "2026-12-24",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-24 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 172,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-23T18:59:42.926138+00:00",
+      "exScore": 1509,
+      "pgreat": 538,
+      "great": 433,
+      "djLevel": "C"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -38981,5 +39539,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-23.77cb696a298e"
+  "dataVersion": "2026-12-24.ce943d84e36b"
 }
