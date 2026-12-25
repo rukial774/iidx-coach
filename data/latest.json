@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-12-25",
-  "generatedAt": "2026-12-24T18:52:41.517056+00:00",
+  "snapshotAsOf": "2026-12-26",
+  "generatedAt": "2026-12-25T18:23:20.373253+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -471,11 +471,11 @@
       "pgreat": "451",
       "great": "320",
       "dj_level": "A",
-      "lastMissCount": 32,
-      "bestMissCount": 32,
-      "artist": "Masayoshi Iimori",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1222,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 32,
+      "lastMissCount": 32,
+      "artist": "Masayoshi Iimori"
     },
     {
       "title": "Dying 4 U",
@@ -589,11 +589,11 @@
       "pgreat": "493",
       "great": "430",
       "dj_level": "B",
-      "lastMissCount": 60,
-      "bestMissCount": 60,
-      "artist": "kradness",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1416,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 60,
+      "lastMissCount": 60,
+      "artist": "kradness"
     },
     {
       "title": "Golden Horn",
@@ -738,11 +738,11 @@
       "pgreat": "445",
       "great": "326",
       "dj_level": "B",
-      "lastMissCount": 30,
-      "bestMissCount": 30,
-      "artist": "猫叉Master",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1216,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 30,
+      "lastMissCount": 30,
+      "artist": "猫叉Master"
     },
     {
       "title": "LEMON MELON COOKIE",
@@ -2112,7 +2112,8 @@
       "dj_level": "C",
       "bestExScore": 1361,
       "bestMissCount": 42,
-      "lastMissCount": 42
+      "lastMissCount": 42,
+      "artist": "Sota Fujimori"
     },
     {
       "title": "ACT0",
@@ -2125,7 +2126,8 @@
       "dj_level": "B",
       "bestExScore": 1320,
       "bestMissCount": 42,
-      "lastMissCount": 42
+      "lastMissCount": 42,
+      "artist": "モリモリあつし"
     },
     {
       "title": "ADVANCE",
@@ -2138,7 +2140,8 @@
       "dj_level": "B",
       "bestExScore": 988,
       "bestMissCount": 61,
-      "lastMissCount": 61
+      "lastMissCount": 61,
+      "artist": "SLAKE"
     },
     {
       "title": "AGETEKE ONDO",
@@ -2151,7 +2154,8 @@
       "dj_level": "B",
       "bestExScore": 1494,
       "bestMissCount": 97,
-      "lastMissCount": 97
+      "lastMissCount": 97,
+      "artist": "暁Records"
     },
     {
       "title": "AKASHIC BREAK",
@@ -2167,7 +2171,8 @@
       "lastExScore": 1378,
       "lastMissCount": 106,
       "notes": 1243,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "BEMANI Sound Team \"TAG\""
     },
     {
       "title": "ALBIDA",
@@ -2180,7 +2185,8 @@
       "dj_level": "C",
       "bestExScore": 1099,
       "bestMissCount": 61,
-      "lastMissCount": 61
+      "lastMissCount": 61,
+      "artist": "DJ YOSHITAKA"
     },
     {
       "title": "ALFARSHEAR 双神威に廻る夢",
@@ -2193,7 +2199,8 @@
       "dj_level": "B",
       "bestExScore": 1309,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "ＴЁЯＲＡ"
     },
     {
       "title": "ALTERNATOR",
@@ -2206,7 +2213,8 @@
       "dj_level": "B",
       "bestExScore": 1488,
       "bestMissCount": 128,
-      "lastMissCount": 128
+      "lastMissCount": 128,
+      "artist": "BEMANI Sound Team \"dj Hellix\""
     },
     {
       "title": "AMICABLE",
@@ -2219,7 +2227,8 @@
       "dj_level": "B",
       "bestExScore": 1502,
       "bestMissCount": 71,
-      "lastMissCount": 71
+      "lastMissCount": 71,
+      "artist": "BEMANI Sound Team \"Sota F.\""
     },
     {
       "title": "ANAGMA",
@@ -2232,7 +2241,8 @@
       "dj_level": "B",
       "bestExScore": 1557,
       "bestMissCount": 87,
-      "lastMissCount": 87
+      "lastMissCount": 87,
+      "artist": "C-Show"
     },
     {
       "title": "ANCHOR",
@@ -2245,7 +2255,8 @@
       "dj_level": "C",
       "bestExScore": 1414,
       "bestMissCount": 101,
-      "lastMissCount": 101
+      "lastMissCount": 101,
+      "artist": "BEMANI Sound Team \"HuΣeR Vs. SYUNN\""
     },
     {
       "title": "ANDROMEDA II",
@@ -2258,7 +2269,8 @@
       "dj_level": "B",
       "bestExScore": 1436,
       "bestMissCount": 73,
-      "lastMissCount": 73
+      "lastMissCount": 73,
+      "artist": "Sota Fujimori"
     },
     {
       "title": "ANEMONE",
@@ -2301,7 +2313,8 @@
       "bestExScore": 1165,
       "bestMissCount": 62,
       "lastExScore": 1165,
-      "lastMissCount": 62
+      "lastMissCount": 62,
+      "artist": "電龍"
     },
     {
       "title": "AO-∞",
@@ -2314,7 +2327,8 @@
       "dj_level": "B",
       "bestExScore": 1607,
       "bestMissCount": 68,
-      "lastMissCount": 68
+      "lastMissCount": 68,
+      "artist": "青龍"
     },
     {
       "title": "AWA AWA",
@@ -2327,7 +2341,8 @@
       "dj_level": "B",
       "bestExScore": 1365,
       "bestMissCount": 63,
-      "lastMissCount": 63
+      "lastMissCount": 63,
+      "artist": "Snail's House"
     },
     {
       "title": "Abyss -The Heavens Remix-",
@@ -2340,7 +2355,8 @@
       "dj_level": "B",
       "bestExScore": 1440,
       "bestMissCount": 75,
-      "lastMissCount": 75
+      "lastMissCount": 75,
+      "artist": "dj TAKA Remixed by Ryu☆"
     },
     {
       "title": "Abyss -The Heavens Remix-",
@@ -2353,7 +2369,8 @@
       "dj_level": "B",
       "bestExScore": 1206,
       "bestMissCount": 42,
-      "lastMissCount": 42
+      "lastMissCount": 42,
+      "artist": "dj TAKA Remixed by Ryu☆"
     },
     {
       "title": "Adularia",
@@ -2366,7 +2383,8 @@
       "dj_level": "C",
       "bestExScore": 993,
       "bestMissCount": 71,
-      "lastMissCount": 71
+      "lastMissCount": 71,
+      "artist": "DJ TOTTO"
     },
     {
       "title": "Aeterna",
@@ -2379,7 +2397,8 @@
       "dj_level": "B",
       "bestExScore": 1555,
       "bestMissCount": 79,
-      "lastMissCount": 79
+      "lastMissCount": 79,
+      "artist": "satella feat. Risa Yuzuki"
     },
     {
       "title": "Aftermath",
@@ -2392,7 +2411,8 @@
       "dj_level": "B",
       "bestExScore": 1529,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "BEMANI Sound Team \"猫叉Master & あさき & Yvya\""
     },
     {
       "title": "Agnus Dei",
@@ -2405,7 +2425,8 @@
       "dj_level": "C",
       "bestExScore": 1167,
       "bestMissCount": 84,
-      "lastMissCount": 84
+      "lastMissCount": 84,
+      "artist": "あさき"
     },
     {
       "title": "Akatsuki",
@@ -2418,7 +2439,8 @@
       "dj_level": "A",
       "bestExScore": 1563,
       "bestMissCount": 39,
-      "lastMissCount": 39
+      "lastMissCount": 39,
+      "artist": "PRIDASK"
     },
     {
       "title": "Almace",
@@ -2431,7 +2453,8 @@
       "dj_level": "B",
       "bestExScore": 1194,
       "bestMissCount": 64,
-      "lastMissCount": 64
+      "lastMissCount": 64,
+      "artist": "Qrispy Joybox"
     },
     {
       "title": "Ambivalent Vermilia",
@@ -2444,7 +2467,8 @@
       "dj_level": "B",
       "bestExScore": 1500,
       "bestMissCount": 61,
-      "lastMissCount": 61
+      "lastMissCount": 61,
+      "artist": "BEMANI Sound Team \"二代目朱雀 feat.朱雀\""
     },
     {
       "title": "Ancient Scapes",
@@ -2457,7 +2481,8 @@
       "dj_level": "B",
       "bestExScore": 1218,
       "bestMissCount": 72,
-      "lastMissCount": 72
+      "lastMissCount": 72,
+      "artist": "Durandal"
     },
     {
       "title": "Angel's Ladder",
@@ -2471,7 +2496,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1323,
       "bestMissCount": 44,
-      "lastMissCount": 44
+      "lastMissCount": 44,
+      "artist": "xi"
     },
     {
       "title": "Anisakis -somatic mutation type\"Forza\"-",
@@ -2484,7 +2510,8 @@
       "dj_level": "B",
       "bestExScore": 1254,
       "bestMissCount": 49,
-      "lastMissCount": 49
+      "lastMissCount": 49,
+      "artist": "朱雀"
     },
     {
       "title": "Answer",
@@ -2497,7 +2524,8 @@
       "dj_level": "B",
       "bestExScore": 1513,
       "bestMissCount": 41,
-      "lastMissCount": 41
+      "lastMissCount": 41,
+      "artist": "星野奏子"
     },
     {
       "title": "Antigravity",
@@ -2510,7 +2538,8 @@
       "dj_level": "B",
       "bestExScore": 1173,
       "bestMissCount": 81,
-      "lastMissCount": 81
+      "lastMissCount": 81,
+      "artist": "t+pazolite"
     },
     {
       "title": "Apocalypse ～dirge of swans～",
@@ -2527,7 +2556,8 @@
       "lastMissCount": 76,
       "lastPlayedAt": "2026-11-18T21:06:17+09:00",
       "notes": 1214,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "Zektbach"
     },
     {
       "title": "Arabian Rave Night",
@@ -2540,7 +2570,8 @@
       "dj_level": "B",
       "bestExScore": 1437,
       "bestMissCount": 42,
-      "lastMissCount": 42
+      "lastMissCount": 42,
+      "artist": "dj MAX STEROID"
     },
     {
       "title": "Arcana",
@@ -2553,7 +2584,8 @@
       "dj_level": "C",
       "bestExScore": 1187,
       "bestMissCount": 58,
-      "lastMissCount": 58
+      "lastMissCount": 58,
+      "artist": "Maozon"
     },
     {
       "title": "Arcanos",
@@ -2566,7 +2598,8 @@
       "dj_level": "B",
       "bestExScore": 1198,
       "bestMissCount": 85,
-      "lastMissCount": 85
+      "lastMissCount": 85,
+      "artist": "DJ Totoriott"
     },
     {
       "title": "Ariah",
@@ -2579,7 +2612,8 @@
       "dj_level": "A",
       "bestExScore": 1496,
       "bestMissCount": 33,
-      "lastMissCount": 33
+      "lastMissCount": 33,
+      "artist": "satella feat.藍月なくる"
     },
     {
       "title": "Artist",
@@ -2593,7 +2627,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1376,
       "bestMissCount": 98,
-      "lastMissCount": 98
+      "lastMissCount": 98,
+      "artist": "CANVAS feat. Quimar"
     },
     {
       "title": "As You Want",
@@ -2606,7 +2641,8 @@
       "dj_level": "C",
       "bestExScore": 1344,
       "bestMissCount": 106,
-      "lastMissCount": 106
+      "lastMissCount": 106,
+      "artist": "Maozon"
     },
     {
       "title": "Ascalon",
@@ -2619,7 +2655,8 @@
       "dj_level": "B",
       "bestExScore": 1331,
       "bestMissCount": 76,
-      "lastMissCount": 76
+      "lastMissCount": 76,
+      "artist": "Qrispy Joybox"
     },
     {
       "title": "Aurora",
@@ -2632,7 +2669,8 @@
       "dj_level": "B",
       "bestExScore": 1312,
       "bestMissCount": 72,
-      "lastMissCount": 72
+      "lastMissCount": 72,
+      "artist": "Ryu☆"
     },
     {
       "title": "B.O.D.Y.",
@@ -5771,9 +5809,9 @@
       "great": "327",
       "dj_level": "A",
       "bestExScore": 1643,
-      "artist": "BEMANI Sound Team \"HuΣeR\" feat.紫村 花澄",
+      "bestMissCount": 23,
       "lastMissCount": 23,
-      "bestMissCount": 23
+      "artist": "BEMANI Sound Team \"HuΣeR\" feat.紫村 花澄"
     },
     {
       "title": "JUSTICE/GUILTY",
@@ -6927,11 +6965,11 @@
       "pgreat": "507",
       "great": "295",
       "dj_level": "B",
-      "lastMissCount": 61,
-      "bestMissCount": 61,
-      "artist": "かめりあ",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1309,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 61,
+      "lastMissCount": 61,
+      "artist": "かめりあ"
     },
     {
       "title": "NNRT",
@@ -7765,11 +7803,11 @@
       "pgreat": "409",
       "great": "307",
       "dj_level": "C",
-      "lastMissCount": 90,
-      "bestMissCount": 90,
-      "artist": "dj TAKA",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1125,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 90,
+      "lastMissCount": 90,
+      "artist": "dj TAKA"
     },
     {
       "title": "RALLY '25",
@@ -8280,11 +8318,11 @@
       "pgreat": "558",
       "great": "368",
       "dj_level": "B",
-      "lastMissCount": 59,
-      "bestMissCount": 59,
-      "artist": "Remixed by xi",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1484,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 59,
+      "lastMissCount": 59,
+      "artist": "Remixed by xi"
     },
     {
       "title": "SOLITON BEAM",
@@ -9121,11 +9159,11 @@
       "pgreat": "535",
       "great": "364",
       "dj_level": "B",
-      "lastMissCount": 90,
-      "bestMissCount": 90,
-      "artist": "Des-TRACT",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1434,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 90,
+      "lastMissCount": 90,
+      "artist": "Des-TRACT"
     },
     {
       "title": "Take It Easy",
@@ -9997,11 +10035,11 @@
       "pgreat": "448",
       "great": "328",
       "dj_level": "B",
-      "lastMissCount": 68,
-      "bestMissCount": 68,
-      "artist": "BEMANI Sound Team \"ZAQUVA\"",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1224,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 68,
+      "lastMissCount": 68,
+      "artist": "BEMANI Sound Team \"ZAQUVA\""
     },
     {
       "title": "Xlo",
@@ -10148,7 +10186,8 @@
       "dj_level": "B",
       "bestExScore": 1316,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "Twin AmadeuS"
     },
     {
       "title": "avant-guerre",
@@ -10162,7 +10201,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1095,
       "bestMissCount": 47,
-      "lastMissCount": 47
+      "lastMissCount": 47,
+      "artist": "Osamu Kubota"
     },
     {
       "title": "awakening",
@@ -10487,11 +10527,11 @@
       "pgreat": "524",
       "great": "388",
       "dj_level": "B",
-      "lastMissCount": 80,
-      "bestMissCount": 80,
-      "artist": "Yuta Imai ≡ Blacklolita",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1436,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 80,
+      "lastMissCount": 80,
+      "artist": "Yuta Imai ≡ Blacklolita"
     },
     {
       "title": "illuminate",
@@ -11925,8 +11965,8 @@
       "great": "343",
       "dj_level": "B",
       "bestExScore": 1523,
-      "lastMissCount": 26,
       "bestMissCount": 26,
+      "lastMissCount": 26,
       "artist": "音戯探偵ひなビタ"
     },
     {
@@ -12839,11 +12879,11 @@
       "pgreat": "589",
       "great": "298",
       "dj_level": "B",
-      "lastMissCount": 63,
-      "bestMissCount": 63,
-      "artist": "RoughSketch Vs. L.E.D.-G",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1476,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 63,
+      "lastMissCount": 63,
+      "artist": "RoughSketch Vs. L.E.D.-G"
     },
     {
       "title": "煉獄のエルフェリア",
@@ -14183,11 +14223,11 @@
       "pgreat": "552",
       "great": "344",
       "dj_level": "B",
-      "lastMissCount": 77,
-      "bestMissCount": 77,
-      "artist": "DJ YOSHITAKA",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1448,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 77,
+      "lastMissCount": 77,
+      "artist": "DJ YOSHITAKA"
     },
     {
       "title": "Ember Lights",
@@ -16877,10 +16917,10 @@
       "pgreat": "561",
       "great": "426",
       "dj_level": "B",
-      "lastMissCount": 104,
+      "bestExScore": 1548,
       "bestMissCount": 104,
-      "artist": "BEMANI Sound Team \"DJ TOTTO\"",
-      "bestExScore": 1548
+      "lastMissCount": 104,
+      "artist": "BEMANI Sound Team \"DJ TOTTO\""
     },
     {
       "title": "華麗なる！音戯探偵ひなビタ",
@@ -40093,5 +40133,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-25.f60b54f1b40a"
+  "dataVersion": "2026-12-26.b1de35f482d8"
 }
