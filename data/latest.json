@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-12-27",
-  "generatedAt": "2026-12-26T19:06:11.727650+00:00",
+  "snapshotAsOf": "2026-12-28",
+  "generatedAt": "2026-12-27T18:58:06.732721+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -589,11 +589,11 @@
       "pgreat": "447",
       "great": "284",
       "dj_level": "B",
-      "lastMissCount": 49,
-      "bestMissCount": 49,
-      "artist": "MK",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1178,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 49,
+      "lastMissCount": 49,
+      "artist": "MK"
     },
     {
       "title": "Glory",
@@ -720,11 +720,11 @@
       "pgreat": "516",
       "great": "312",
       "dj_level": "A",
-      "lastMissCount": 41,
-      "bestMissCount": 41,
-      "artist": "Caldeira feat.星野奏子",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1344,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 41,
+      "lastMissCount": 41,
+      "artist": "Caldeira feat.星野奏子"
     },
     {
       "title": "IXION",
@@ -747,6 +747,21 @@
       "great": "300",
       "dj_level": "A",
       "bestExScore": 1460
+    },
+    {
+      "title": "In The Breeze",
+      "difficulty": "A",
+      "level": 9,
+      "lamp": "EASY",
+      "ex_score": "942",
+      "pgreat": "345",
+      "great": "252",
+      "dj_level": "C",
+      "lastMissCount": 77,
+      "bestMissCount": 77,
+      "artist": "96 & Sota ft. Mayumi Morinaga",
+      "bestExScore": 942,
+      "baselineLamp": "UNKNOWN"
     },
     {
       "title": "JUST SYNC ft.Kanae Asaba",
@@ -871,11 +886,11 @@
       "pgreat": "457",
       "great": "323",
       "dj_level": "B",
-      "lastMissCount": 34,
-      "bestMissCount": 34,
-      "artist": "Dirty Androids",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1237,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 34,
+      "lastMissCount": 34,
+      "artist": "Dirty Androids"
     },
     {
       "title": "My Sweet Bird?",
@@ -2973,7 +2988,8 @@
       "dj_level": "B",
       "bestExScore": 1324,
       "bestMissCount": 44,
-      "lastMissCount": 44
+      "lastMissCount": 44,
+      "artist": "nomico / DOWNFORCE"
     },
     {
       "title": "BREATH",
@@ -2987,7 +3003,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 952,
       "bestMissCount": 63,
-      "lastMissCount": 63
+      "lastMissCount": 63,
+      "artist": "SPARKER"
     },
     {
       "title": "BabeL ～Grand Story～",
@@ -3254,7 +3271,8 @@
       "dj_level": "B",
       "bestExScore": 1485,
       "bestMissCount": 95,
-      "lastMissCount": 95
+      "lastMissCount": 95,
+      "artist": "MK"
     },
     {
       "title": "Break Stasis",
@@ -3268,7 +3286,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1522,
       "bestMissCount": 88,
-      "lastMissCount": 88
+      "lastMissCount": 88,
+      "artist": "Hommarju & Akira Complex"
     },
     {
       "title": "Breakin' Chain",
@@ -3281,7 +3300,8 @@
       "dj_level": "B",
       "bestExScore": 1414,
       "bestMissCount": 57,
-      "lastMissCount": 57
+      "lastMissCount": 57,
+      "artist": "REDALiCE feat. MONICO"
     },
     {
       "title": "Breaking the ground",
@@ -3295,7 +3315,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1455,
       "bestMissCount": 127,
-      "lastMissCount": 127
+      "lastMissCount": 127,
+      "artist": "Art of Fighters"
     },
     {
       "title": "Broken Sword",
@@ -3313,7 +3334,8 @@
       "lastMissCount": 46,
       "lastPlayedAt": "2026-11-07T14:36:53+09:00",
       "notes": 1054,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "金獅子 VS 麒麟"
     },
     {
       "title": "Buffalo",
@@ -3326,7 +3348,8 @@
       "dj_level": "B",
       "bestExScore": 1126,
       "bestMissCount": 60,
-      "lastMissCount": 60
+      "lastMissCount": 60,
+      "artist": "good-cool feat. Hideo Suwa"
     },
     {
       "title": "CADENZA",
@@ -3340,7 +3363,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1604,
       "bestMissCount": 64,
-      "lastMissCount": 64
+      "lastMissCount": 64,
+      "artist": "lapix ∞ BEMANI Sound Team \"L.E.D.\""
     },
     {
       "title": "COLOR BURST",
@@ -3366,7 +3390,8 @@
       "dj_level": "C",
       "bestExScore": 942,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "朱雀"
     },
     {
       "title": "COSMIC RAY",
@@ -3379,7 +3404,8 @@
       "dj_level": "B",
       "bestExScore": 1289,
       "bestMissCount": 52,
-      "lastMissCount": 52
+      "lastMissCount": 52,
+      "artist": "BEMANI Sound Team \"Captain Sonic\""
     },
     {
       "title": "COUNTING SHEEP ft. Kanae Asaba",
@@ -3392,7 +3418,8 @@
       "dj_level": "B",
       "bestExScore": 1462,
       "bestMissCount": 65,
-      "lastMissCount": 65
+      "lastMissCount": 65,
+      "artist": "Xceon"
     },
     {
       "title": "CROSSROAD ～Left Story～",
@@ -3404,12 +3431,13 @@
       "great": "312",
       "dj_level": "A",
       "bestExScore": 1630,
-      "bestMissCount": 31,
+      "bestMissCount": 27,
       "lastExScore": 1630,
-      "lastMissCount": 31,
+      "lastMissCount": 27,
       "lastPlayedAt": "2026-11-18T19:51:50+09:00",
       "notes": 1097,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "jun with TAHIRIH"
     },
     {
       "title": "CUE CUE RESCUE",
@@ -3437,7 +3465,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1508,
       "bestMissCount": 58,
-      "lastMissCount": 58
+      "lastMissCount": 58,
+      "artist": "OSTER project feat. かなたん"
     },
     {
       "title": "Candy Galy",
@@ -3450,7 +3479,8 @@
       "dj_level": "B",
       "bestExScore": 1460,
       "bestMissCount": 85,
-      "lastMissCount": 85
+      "lastMissCount": 85,
+      "artist": "Risk Junk-G"
     },
     {
       "title": "CaptivAte～裁き～(SUBLIME TECHNO MIX)",
@@ -3464,7 +3494,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1548,
       "bestMissCount": 50,
-      "lastMissCount": 50
+      "lastMissCount": 50,
+      "artist": "Remixed by DJ YOSHITAKA"
     },
     {
       "title": "CaptivAte～誓い～",
@@ -3477,7 +3508,8 @@
       "dj_level": "B",
       "bestExScore": 1411,
       "bestMissCount": 52,
-      "lastMissCount": 52
+      "lastMissCount": 52,
+      "artist": "A/I"
     },
     {
       "title": "Carmina",
@@ -3491,7 +3523,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1483,
       "bestMissCount": 77,
-      "lastMissCount": 77
+      "lastMissCount": 77,
+      "artist": "CANVAS feat. Quimar"
     },
     {
       "title": "Catch Me",
@@ -3505,7 +3538,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1071,
       "bestMissCount": 70,
-      "lastMissCount": 70
+      "lastMissCount": 70,
+      "artist": "DJ Yoshitaka feat. ERi"
     },
     {
       "title": "Catch Our Fire!",
@@ -3518,7 +3552,8 @@
       "dj_level": "C",
       "bestExScore": 1255,
       "bestMissCount": 81,
-      "lastMissCount": 81
+      "lastMissCount": 81,
+      "artist": "中島由貴"
     },
     {
       "title": "Caterpillar",
@@ -3544,7 +3579,8 @@
       "dj_level": "C",
       "bestExScore": 1313,
       "bestMissCount": 68,
-      "lastMissCount": 68
+      "lastMissCount": 68,
+      "artist": "Recycle"
     },
     {
       "title": "Chain of pain",
@@ -3557,7 +3593,8 @@
       "dj_level": "B",
       "bestExScore": 1343,
       "bestMissCount": 66,
-      "lastMissCount": 66
+      "lastMissCount": 66,
+      "artist": "kors k VS 猫叉Master+"
     },
     {
       "title": "Chasing After YOU ～夢の欠片～ ft. 小林マナ",
@@ -3570,7 +3607,8 @@
       "dj_level": "B",
       "bestExScore": 1285,
       "bestMissCount": 40,
-      "lastMissCount": 40
+      "lastMissCount": 40,
+      "artist": "Xceon"
     },
     {
       "title": "Chemical Cookie",
@@ -3583,7 +3621,8 @@
       "dj_level": "B",
       "bestExScore": 1207,
       "bestMissCount": 73,
-      "lastMissCount": 73
+      "lastMissCount": 73,
+      "artist": "YUC'e"
     },
     {
       "title": "Chewingood!!!",
@@ -3596,7 +3635,8 @@
       "dj_level": "B",
       "bestExScore": 1609,
       "bestMissCount": 100,
-      "lastMissCount": 100
+      "lastMissCount": 100,
+      "artist": "TORIENA"
     },
     {
       "title": "Citroforte",
@@ -3609,7 +3649,8 @@
       "dj_level": "B",
       "bestExScore": 1137,
       "bestMissCount": 73,
-      "lastMissCount": 73
+      "lastMissCount": 73,
+      "artist": "REMO-CON"
     },
     {
       "title": "Close the World feat.a☆ru",
@@ -3622,7 +3663,8 @@
       "dj_level": "B",
       "bestExScore": 1343,
       "bestMissCount": 49,
-      "lastMissCount": 49
+      "lastMissCount": 49,
+      "artist": "天叢雲剣"
     },
     {
       "title": "CoMAAAAAAA",
@@ -3635,7 +3677,8 @@
       "dj_level": "B",
       "bestExScore": 1552,
       "bestMissCount": 36,
-      "lastMissCount": 36
+      "lastMissCount": 36,
+      "artist": "Ryu☆"
     },
     {
       "title": "Colorful Cookie",
@@ -3647,12 +3690,13 @@
       "great": "329",
       "dj_level": "A",
       "bestExScore": 1549,
-      "bestMissCount": 46,
+      "bestMissCount": 34,
       "lastExScore": 1536,
-      "lastMissCount": 46,
+      "lastMissCount": 34,
       "lastPlayedAt": "2026-11-10T19:43:02+09:00",
       "notes": 1143,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "Lucky Vacuum"
     },
     {
       "title": "Colors -Y&Co. Eurobeat Remix-",
@@ -3669,7 +3713,8 @@
       "lastMissCount": 84,
       "lastPlayedAt": "2026-11-09T18:06:08+09:00",
       "notes": 1100,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "dj TAKA (remixed by 横田商会)"
     },
     {
       "title": "Concertino in Blue",
@@ -3682,7 +3727,8 @@
       "dj_level": "C",
       "bestExScore": 908,
       "bestMissCount": 74,
-      "lastMissCount": 74
+      "lastMissCount": 74,
+      "artist": "佐々木博史"
     },
     {
       "title": "Confiserie",
@@ -3695,7 +3741,8 @@
       "dj_level": "C",
       "bestExScore": 1132,
       "bestMissCount": 64,
-      "lastMissCount": 64
+      "lastMissCount": 64,
+      "artist": "L.E.D. vs S-C-U"
     },
     {
       "title": "Cradle",
@@ -3709,7 +3756,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1048,
       "bestMissCount": 39,
-      "lastMissCount": 39
+      "lastMissCount": 39,
+      "artist": "positive MA feat.akino"
     },
     {
       "title": "Cranberry City ft. Luschel",
@@ -5902,11 +5950,11 @@
       "pgreat": "530",
       "great": "372",
       "dj_level": "C",
-      "lastMissCount": 122,
-      "bestMissCount": 122,
-      "artist": "DJ YOSHITAKA",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1432,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 122,
+      "lastMissCount": 122,
+      "artist": "DJ YOSHITAKA"
     },
     {
       "title": "JUSTICE/GUILTY",
@@ -8698,6 +8746,20 @@
       "bestExScore": 1173
     },
     {
+      "title": "Shirdal",
+      "difficulty": "A",
+      "level": 10,
+      "lamp": "FAILED",
+      "ex_score": "1372",
+      "pgreat": "500",
+      "great": "372",
+      "dj_level": "C",
+      "lastMissCount": 97,
+      "bestMissCount": 97,
+      "artist": "Dirty Androids",
+      "bestExScore": 1372
+    },
+    {
       "title": "Shooting Fireball",
       "difficulty": "H",
       "level": 10,
@@ -8732,8 +8794,8 @@
       "great": "314",
       "dj_level": "A",
       "bestExScore": 1388,
-      "lastMissCount": 60,
       "bestMissCount": 60,
+      "lastMissCount": 60,
       "artist": "MK&Kanae Asaba"
     },
     {
@@ -8855,11 +8917,11 @@
       "pgreat": "381",
       "great": "369",
       "dj_level": "C",
-      "lastMissCount": 87,
-      "bestMissCount": 87,
-      "artist": "DJ Yoshitaka VS. DJ Mass MAD Izm*",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1131,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 87,
+      "lastMissCount": 87,
+      "artist": "DJ Yoshitaka VS. DJ Mass MAD Izm*"
     },
     {
       "title": "Snakey Kung-fu",
@@ -9051,8 +9113,8 @@
       "great": "339",
       "dj_level": "A",
       "bestExScore": 1427,
-      "lastMissCount": 21,
       "bestMissCount": 21,
+      "lastMissCount": 21,
       "artist": "DJ Genki feat. Yukacco"
     },
     {
@@ -9088,8 +9150,8 @@
       "great": "341",
       "dj_level": "B",
       "bestExScore": 1203,
-      "lastMissCount": 39,
       "bestMissCount": 39,
+      "lastMissCount": 39,
       "artist": "猫叉Master"
     },
     {
@@ -9101,11 +9163,11 @@
       "pgreat": "565",
       "great": "374",
       "dj_level": "B",
-      "lastMissCount": 103,
-      "bestMissCount": 103,
-      "artist": "Yuta Imai",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1504,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 103,
+      "lastMissCount": 103,
+      "artist": "Yuta Imai"
     },
     {
       "title": "TA・DA ☆ YO・SHI",
@@ -9564,11 +9626,11 @@
       "pgreat": "489",
       "great": "370",
       "dj_level": "B",
-      "lastMissCount": 55,
-      "bestMissCount": 55,
-      "artist": "BEMANI Sound Team \"dj TAKA\"",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1348,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 55,
+      "lastMissCount": 55,
+      "artist": "BEMANI Sound Team \"dj TAKA\""
     },
     {
       "title": "Triple Counter",
@@ -10445,7 +10507,10 @@
       "pgreat": "514",
       "great": "355",
       "dj_level": "B",
-      "bestExScore": 1383
+      "bestExScore": 1383,
+      "artist": "猫叉Master feat.三澤 秋",
+      "lastMissCount": 64,
+      "bestMissCount": 64
     },
     {
       "title": "dAuntl3ss",
@@ -10952,11 +11017,11 @@
       "pgreat": "488",
       "great": "290",
       "dj_level": "B",
-      "lastMissCount": 37,
-      "bestMissCount": 37,
-      "artist": "上ノ瀬つかさ",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1266,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 37,
+      "lastMissCount": 37,
+      "artist": "上ノ瀬つかさ"
     },
     {
       "title": "rumrum triplets",
@@ -11524,8 +11589,8 @@
       "great": "313",
       "dj_level": "A",
       "bestExScore": 1575,
-      "lastMissCount": 27,
       "bestMissCount": 27,
+      "lastMissCount": 27,
       "artist": "Pizuya's Cell"
     },
     {
@@ -12163,8 +12228,8 @@
       "great": "370",
       "dj_level": "A",
       "bestExScore": 1724,
-      "lastMissCount": 47,
       "bestMissCount": 47,
+      "lastMissCount": 47,
       "artist": "ピノキオピー"
     },
     {
@@ -12445,8 +12510,8 @@
       "great": "335",
       "dj_level": "C",
       "bestExScore": 1239,
-      "lastMissCount": 59,
       "bestMissCount": 59,
+      "lastMissCount": 59,
       "artist": "Cuvelia"
     },
     {
@@ -14800,10 +14865,10 @@
       "pgreat": "560",
       "great": "393",
       "dj_level": "C",
-      "lastMissCount": 157,
+      "bestExScore": 1513,
       "bestMissCount": 157,
-      "artist": "O/iviA",
-      "bestExScore": 1513
+      "lastMissCount": 157,
+      "artist": "O/iviA"
     },
     {
       "title": "Inner Spirit",
@@ -16107,11 +16172,11 @@
       "pgreat": "588",
       "great": "423",
       "dj_level": "B",
-      "lastMissCount": 114,
-      "bestMissCount": 114,
-      "artist": "kors k",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1599,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 114,
+      "lastMissCount": 114,
+      "artist": "kors k"
     },
     {
       "title": "X-ray binary",
@@ -16546,10 +16611,10 @@
       "pgreat": "585",
       "great": "355",
       "dj_level": "B",
-      "lastMissCount": 148,
+      "bestExScore": 1525,
       "bestMissCount": 148,
-      "artist": "Zektbach",
-      "bestExScore": 1525
+      "lastMissCount": 148,
+      "artist": "Zektbach"
     },
     {
       "title": "セロトニン",
@@ -16653,6 +16718,20 @@
       "artist": "ヒゲドライバー join. 新菜まこ & 松平なな"
     },
     {
+      "title": "バッドエンド・シンドローム",
+      "difficulty": "A",
+      "level": 11,
+      "lamp": "FAILED",
+      "ex_score": "1774",
+      "pgreat": "701",
+      "great": "372",
+      "dj_level": "A",
+      "lastMissCount": 77,
+      "bestMissCount": 77,
+      "artist": "かめりあ feat. ななひら",
+      "bestExScore": 1774
+    },
+    {
       "title": "パ→ピ→プ→Yeah!",
       "difficulty": "A",
       "level": 11,
@@ -16675,11 +16754,11 @@
       "pgreat": "624",
       "great": "478",
       "dj_level": "B",
-      "lastMissCount": 138,
-      "bestMissCount": 138,
-      "artist": "BEMANI Sound Team \"PON\" feat.かなたん",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1726,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 138,
+      "lastMissCount": 138,
+      "artist": "BEMANI Sound Team \"PON\" feat.かなたん"
     },
     {
       "title": "フォニイ",
@@ -40410,6 +40489,51 @@
       "pgreat": 515,
       "great": 394,
       "djLevel": "C"
+    },
+    {
+      "id": "eamu-lamp-20261228-2113ee0d5c1c",
+      "title": "In The Breeze",
+      "difficulty": "A",
+      "level": 9,
+      "date": "2026-12-28",
+      "knownAsOf": "2026-12-28",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-snapshot-diff",
+      "createdAt": "2026-12-27T18:58:06.736422+00:00",
+      "previousLamp": "UNKNOWN",
+      "dateSource": "e-amusement 譜面一覧で 2026-12-28 に初確認（確認日の新規ランプとして記録）",
+      "memo": "2026-12-28 の一覧で初めて確認したクリアを、確認日の新規ランプとして記録。プレー日は未確定。",
+      "exScore": 942,
+      "pgreat": 345,
+      "great": 252,
+      "djLevel": "C",
+      "bp": 77,
+      "bpRule": "badPoor"
+    },
+    {
+      "id": "eamu-bp-20261228-3cbe007442ce",
+      "title": "chrono diver -fragment-",
+      "difficulty": "L",
+      "level": 10,
+      "date": "2026-12-28",
+      "knownAsOf": "2026-12-28",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-28 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 64,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-27T18:58:12.598286+00:00",
+      "exScore": 1383,
+      "pgreat": 514,
+      "great": 355,
+      "djLevel": "B"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -40679,5 +40803,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-27.f490b7b6d20b"
+  "dataVersion": "2026-12-28.1d4b40ef2d50"
 }
