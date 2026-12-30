@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAsOf": "2026-12-30",
-  "generatedAt": "2026-12-29T18:47:02.703476+00:00",
+  "snapshotAsOf": "2026-12-31",
+  "generatedAt": "2026-12-30T18:43:44.832474+00:00",
   "charts": [
     {
       "title": "Darling my LUV",
@@ -1127,11 +1127,11 @@
       "pgreat": "458",
       "great": "324",
       "dj_level": "A",
-      "lastMissCount": 34,
-      "bestMissCount": 34,
-      "artist": "PRIDASK",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1240,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 34,
+      "lastMissCount": 34,
+      "artist": "PRIDASK"
     },
     {
       "title": "Somebody Like You",
@@ -1493,8 +1493,8 @@
       "great": "279",
       "dj_level": "C",
       "bestExScore": 1119,
-      "lastMissCount": 69,
       "bestMissCount": 69,
+      "lastMissCount": 69,
       "artist": "HHH+H"
     },
     {
@@ -1562,11 +1562,11 @@
       "pgreat": "458",
       "great": "302",
       "dj_level": "B",
-      "lastMissCount": 42,
-      "bestMissCount": 42,
-      "artist": "Nhato feat. Kanae Asaba & はるまき (from ボタニカルな暮らし。)",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1218,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 42,
+      "lastMissCount": 42,
+      "artist": "Nhato feat. Kanae Asaba & はるまき (from ボタニカルな暮らし。)"
     },
     {
       "title": "タシカナモノ",
@@ -1837,11 +1837,11 @@
       "pgreat": "359",
       "great": "264",
       "dj_level": "B",
-      "lastMissCount": 71,
-      "bestMissCount": 71,
-      "artist": "NAOKI feat.星野奏子",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 982,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 71,
+      "lastMissCount": 71,
+      "artist": "NAOKI feat.星野奏子"
     },
     {
       "title": "悪ジ狂キ",
@@ -4871,10 +4871,10 @@
       "pgreat": "387",
       "great": "254",
       "dj_level": "C",
-      "lastMissCount": 100,
+      "bestExScore": 1028,
       "bestMissCount": 100,
-      "artist": "RAM",
-      "bestExScore": 1028
+      "lastMissCount": 100,
+      "artist": "RAM"
     },
     {
       "title": "FERMI PARADOX",
@@ -5032,7 +5032,8 @@
       "dj_level": "B",
       "bestExScore": 1390,
       "bestMissCount": 63,
-      "lastMissCount": 63
+      "lastMissCount": 63,
+      "artist": "kors k as disconation"
     },
     {
       "title": "Flip Flap",
@@ -5046,7 +5047,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1359,
       "bestMissCount": 65,
-      "lastMissCount": 65
+      "lastMissCount": 65,
+      "artist": "kors k"
     },
     {
       "title": "Fly Above",
@@ -5058,7 +5060,10 @@
       "great": "302",
       "dj_level": "A",
       "baselineLamp": "UNKNOWN",
-      "bestExScore": 1424
+      "bestExScore": 1424,
+      "artist": "Sota Fujimori",
+      "lastMissCount": 8,
+      "bestMissCount": 8
     },
     {
       "title": "Fly Above (Vicissitude Remix)",
@@ -5089,7 +5094,8 @@
       "lastMissCount": 14,
       "lastPlayedAt": "2026-11-18T19:55:04+09:00",
       "notes": 1050,
-      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み"
+      "notesSource": "撮影リザルトの表示ノーツ数・コーチ確認済み",
+      "artist": "Sota Fujimori"
     },
     {
       "title": "Fly you to the star",
@@ -5102,7 +5108,8 @@
       "dj_level": "B",
       "bestExScore": 1374,
       "bestMissCount": 73,
-      "lastMissCount": 73
+      "lastMissCount": 73,
+      "artist": "Another Infinity feat. Mayumi Morinaga"
     },
     {
       "title": "FlyAway",
@@ -5116,7 +5123,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1163,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "Blacklolita"
     },
     {
       "title": "Flying Castle",
@@ -5130,7 +5138,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1459,
       "bestMissCount": 40,
-      "lastMissCount": 40
+      "lastMissCount": 40,
+      "artist": "lapix"
     },
     {
       "title": "Follow Tomorrow",
@@ -5143,7 +5152,8 @@
       "dj_level": "B",
       "bestExScore": 1306,
       "bestMissCount": 50,
-      "lastMissCount": 50
+      "lastMissCount": 50,
+      "artist": "HHH×MM×ST"
     },
     {
       "title": "Forgetting Machine",
@@ -5156,7 +5166,8 @@
       "dj_level": "B",
       "bestExScore": 988,
       "bestMissCount": 32,
-      "lastMissCount": 32
+      "lastMissCount": 32,
+      "artist": "TAKU INOUE"
     },
     {
       "title": "Freeway Shuffle",
@@ -5169,7 +5180,8 @@
       "dj_level": "C",
       "bestExScore": 1009,
       "bestMissCount": 68,
-      "lastMissCount": 68
+      "lastMissCount": 68,
+      "artist": "dj TAKA"
     },
     {
       "title": "Frisk And Squeak",
@@ -5182,7 +5194,8 @@
       "dj_level": "B",
       "bestExScore": 1384,
       "bestMissCount": 84,
-      "lastMissCount": 84
+      "lastMissCount": 84,
+      "artist": "nora2r"
     },
     {
       "title": "From Human Blood",
@@ -5195,7 +5208,8 @@
       "dj_level": "B",
       "bestExScore": 1274,
       "bestMissCount": 37,
-      "lastMissCount": 37
+      "lastMissCount": 37,
+      "artist": "BEMANI Sound Team \"U1-ASAMi\""
     },
     {
       "title": "From Time To Time",
@@ -5208,7 +5222,8 @@
       "dj_level": "C",
       "bestExScore": 1382,
       "bestMissCount": 53,
-      "lastMissCount": 53
+      "lastMissCount": 53,
+      "artist": "sanodg"
     },
     {
       "title": "G59",
@@ -5221,7 +5236,8 @@
       "dj_level": "B",
       "bestExScore": 1406,
       "bestMissCount": 77,
-      "lastMissCount": 77
+      "lastMissCount": 77,
+      "artist": "怒れる金の獅子"
     },
     {
       "title": "GAIA",
@@ -5235,7 +5251,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1384,
       "bestMissCount": 59,
-      "lastMissCount": 59
+      "lastMissCount": 59,
+      "artist": "猫叉L.E.D.Master+"
     },
     {
       "title": "GALGALIM",
@@ -5248,7 +5265,8 @@
       "dj_level": "C",
       "bestExScore": 1082,
       "bestMissCount": 75,
-      "lastMissCount": 75
+      "lastMissCount": 75,
+      "artist": "L.E.D."
     },
     {
       "title": "GENE",
@@ -5262,7 +5280,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1203,
       "bestMissCount": 35,
-      "lastMissCount": 35
+      "lastMissCount": 35,
+      "artist": "VINCENT GANATCH"
     },
     {
       "title": "GENERATE feat.綾倉盟",
@@ -5275,7 +5294,8 @@
       "dj_level": "B",
       "bestExScore": 1451,
       "bestMissCount": 38,
-      "lastMissCount": 38
+      "lastMissCount": 38,
+      "artist": "Masayoshi Minoshima"
     },
     {
       "title": "GENOCIDE",
@@ -5288,7 +5308,8 @@
       "dj_level": "C",
       "bestExScore": 1144,
       "bestMissCount": 109,
-      "lastMissCount": 109
+      "lastMissCount": 109,
+      "artist": "dj Killer"
     },
     {
       "title": "GET UP AGAIN",
@@ -5302,7 +5323,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1439,
       "bestMissCount": 82,
-      "lastMissCount": 82
+      "lastMissCount": 82,
+      "artist": "Zekk feat. くらべ"
     },
     {
       "title": "GHOST REVIVAL",
@@ -5315,7 +5337,8 @@
       "dj_level": "C",
       "bestExScore": 1447,
       "bestMissCount": 83,
-      "lastMissCount": 83
+      "lastMissCount": 83,
+      "artist": "L.E.D."
     },
     {
       "title": "GO OVER WITH GLARE -ROOTAGE 26-",
@@ -5329,7 +5352,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1334,
       "bestMissCount": 58,
-      "lastMissCount": 58
+      "lastMissCount": 58,
+      "artist": "BEMANI Sound Team \"L.E.D.-G\""
     },
     {
       "title": "GOLD RUSH (all-or-nothing MIX)",
@@ -5342,7 +5366,8 @@
       "dj_level": "B",
       "bestExScore": 1363,
       "bestMissCount": 72,
-      "lastMissCount": 72
+      "lastMissCount": 72,
+      "artist": "DJ YOSHITAKA with beatnation"
     },
     {
       "title": "GRADIUS -FULL SPEED-",
@@ -5355,7 +5380,8 @@
       "dj_level": "C",
       "bestExScore": 1071,
       "bestMissCount": 84,
-      "lastMissCount": 84
+      "lastMissCount": 84,
+      "artist": "Mr.T"
     },
     {
       "title": "GRADIUS 2012",
@@ -5369,7 +5395,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1660,
       "bestMissCount": 85,
-      "lastMissCount": 85
+      "lastMissCount": 85,
+      "artist": "Sota Fujimori"
     },
     {
       "title": "GRAVITON",
@@ -5382,7 +5409,8 @@
       "dj_level": "B",
       "bestExScore": 1269,
       "bestMissCount": 28,
-      "lastMissCount": 28
+      "lastMissCount": 28,
+      "artist": "BEMANI Sound Team \"L.E.D.\""
     },
     {
       "title": "GREEN EYES",
@@ -5396,7 +5424,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1288,
       "bestMissCount": 86,
-      "lastMissCount": 86
+      "lastMissCount": 86,
+      "artist": "SLAKE"
     },
     {
       "title": "GRID KNIGHT",
@@ -5410,7 +5439,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1521,
       "bestMissCount": 54,
-      "lastMissCount": 54
+      "lastMissCount": 54,
+      "artist": "SAW WAVE SQUAD"
     },
     {
       "title": "GUILTY",
@@ -5424,7 +5454,8 @@
       "baselineLamp": "UNKNOWN",
       "bestExScore": 1013,
       "bestMissCount": 80,
-      "lastMissCount": 80
+      "lastMissCount": 80,
+      "artist": "D.J.SETUP"
     },
     {
       "title": "Galaxy Collapse",
@@ -5437,7 +5468,8 @@
       "dj_level": "B",
       "bestExScore": 1164,
       "bestMissCount": 57,
-      "lastMissCount": 57
+      "lastMissCount": 57,
+      "artist": "BEMANI Sound Team \"めめめ\""
     },
     {
       "title": "Ganymede",
@@ -5463,7 +5495,10 @@
       "pgreat": "567",
       "great": "315",
       "dj_level": "B",
-      "bestExScore": 1449
+      "bestExScore": 1449,
+      "artist": "Maozon",
+      "lastMissCount": 60,
+      "bestMissCount": 60
     },
     {
       "title": "Get Into The Groove feat.WaMi",
@@ -5490,7 +5525,8 @@
       "dj_level": "C",
       "bestExScore": 1357,
       "bestMissCount": 69,
-      "lastMissCount": 69
+      "lastMissCount": 69,
+      "artist": "Maozon"
     },
     {
       "title": "Get set, Go! feat.Kanae Asaba",
@@ -5503,7 +5539,8 @@
       "dj_level": "B",
       "bestExScore": 1283,
       "bestMissCount": 28,
-      "lastMissCount": 28
+      "lastMissCount": 28,
+      "artist": "MK"
     },
     {
       "title": "Get'em up to R.A.V.E",
@@ -5516,7 +5553,8 @@
       "dj_level": "C",
       "bestExScore": 1239,
       "bestMissCount": 78,
-      "lastMissCount": 78
+      "lastMissCount": 78,
+      "artist": "Disconation"
     },
     {
       "title": "GiGaGaHell",
@@ -5529,7 +5567,8 @@
       "dj_level": "B",
       "bestExScore": 1281,
       "bestMissCount": 61,
-      "lastMissCount": 61
+      "lastMissCount": 61,
+      "artist": "m1dy, RoughSketch"
     },
     {
       "title": "Go Ahead!!",
@@ -5542,7 +5581,8 @@
       "dj_level": "B",
       "bestExScore": 912,
       "bestMissCount": 81,
-      "lastMissCount": 81
+      "lastMissCount": 81,
+      "artist": "Ryu☆ Vs. Sota"
     },
     {
       "title": "Go Beyond!!",
@@ -5555,7 +5595,8 @@
       "dj_level": "B",
       "bestExScore": 1106,
       "bestMissCount": 54,
-      "lastMissCount": 54
+      "lastMissCount": 54,
+      "artist": "Ryu☆ Vs. Sota"
     },
     {
       "title": "Go Faraway",
@@ -5568,7 +5609,8 @@
       "dj_level": "B",
       "bestExScore": 1550,
       "bestMissCount": 45,
-      "lastMissCount": 45
+      "lastMissCount": 45,
+      "artist": "DJ Noriken feat. Yukacco"
     },
     {
       "title": "God Mind",
@@ -5581,7 +5623,8 @@
       "dj_level": "C",
       "bestExScore": 1433,
       "bestMissCount": 102,
-      "lastMissCount": 102
+      "lastMissCount": 102,
+      "artist": "Tatsunoshin"
     },
     {
       "title": "Godspeed",
@@ -5594,7 +5637,8 @@
       "dj_level": "B",
       "bestExScore": 1129,
       "bestMissCount": 64,
-      "lastMissCount": 64
+      "lastMissCount": 64,
+      "artist": "dj TAKA xxx 猫叉Master xxx L.E.D."
     },
     {
       "title": "Golden Palms",
@@ -5983,11 +6027,11 @@
       "pgreat": "440",
       "great": "343",
       "dj_level": "B",
-      "lastMissCount": 77,
-      "bestMissCount": 77,
-      "artist": "Eagle",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1223,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 77,
+      "lastMissCount": 77,
+      "artist": "Eagle"
     },
     {
       "title": "IDOL syndrome.",
@@ -7856,10 +7900,10 @@
       "pgreat": "424",
       "great": "274",
       "dj_level": "C",
-      "lastMissCount": 116,
+      "bestExScore": 1122,
       "bestMissCount": 116,
-      "artist": "270",
-      "bestExScore": 1122
+      "lastMissCount": 116,
+      "artist": "270"
     },
     {
       "title": "PERFECT HUMAN",
@@ -8035,8 +8079,8 @@
       "great": "279",
       "dj_level": "B",
       "bestExScore": 1197,
-      "lastMissCount": 72,
       "bestMissCount": 72,
+      "lastMissCount": 72,
       "artist": "Kiyommy+Seiya"
     },
     {
@@ -8255,11 +8299,11 @@
       "pgreat": "462",
       "great": "381",
       "dj_level": "B",
-      "lastMissCount": 96,
-      "bestMissCount": 96,
-      "artist": "DJ Mass MAD Izm*",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1305,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 96,
+      "lastMissCount": 96,
+      "artist": "DJ Mass MAD Izm*"
     },
     {
       "title": "RALLY '25",
@@ -8787,8 +8831,8 @@
       "great": "323",
       "dj_level": "C",
       "bestExScore": 1127,
-      "lastMissCount": 116,
       "bestMissCount": 116,
+      "lastMissCount": 116,
       "artist": "L.E.D."
     },
     {
@@ -9357,8 +9401,8 @@
       "great": "292",
       "dj_level": "B",
       "bestExScore": 1206,
-      "lastMissCount": 27,
       "bestMissCount": 27,
+      "lastMissCount": 27,
       "artist": "Nhato"
     },
     {
@@ -10094,8 +10138,8 @@
       "great": "359",
       "dj_level": "B",
       "bestExScore": 1497,
-      "lastMissCount": 48,
       "bestMissCount": 48,
+      "lastMissCount": 48,
       "artist": "Risk Junk"
     },
     {
@@ -10183,8 +10227,8 @@
       "great": "322",
       "dj_level": "C",
       "bestExScore": 1046,
-      "lastMissCount": 43,
       "bestMissCount": 43,
+      "lastMissCount": 43,
       "artist": "TAKA respect for J.S.B."
     },
     {
@@ -10368,8 +10412,8 @@
       "great": "297",
       "dj_level": "B",
       "bestExScore": 1165,
-      "lastMissCount": 85,
       "bestMissCount": 85,
+      "lastMissCount": 85,
       "artist": "Mystic Moon"
     },
     {
@@ -10522,11 +10566,11 @@
       "pgreat": "560",
       "great": "357",
       "dj_level": "B",
-      "lastMissCount": 113,
-      "bestMissCount": 113,
-      "artist": "DJ CHUCKY feat. Jonjo",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1477,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 113,
+      "lastMissCount": 113,
+      "artist": "DJ CHUCKY feat. Jonjo"
     },
     {
       "title": "WaterCube Pf.(RX-Ver.S.P.L.)",
@@ -10702,8 +10746,8 @@
       "great": "326",
       "dj_level": "B",
       "bestExScore": 1328,
-      "lastMissCount": 56,
       "bestMissCount": 56,
+      "lastMissCount": 56,
       "artist": "Tatsh"
     },
     {
@@ -11667,10 +11711,10 @@
       "pgreat": "453",
       "great": "317",
       "dj_level": "B",
-      "lastMissCount": 64,
+      "bestExScore": 1223,
       "bestMissCount": 64,
-      "artist": "kors k vs teranoid",
-      "bestExScore": 1223
+      "lastMissCount": 64,
+      "artist": "kors k vs teranoid"
     },
     {
       "title": "u gotta beat",
@@ -11715,11 +11759,11 @@
       "pgreat": "469",
       "great": "375",
       "dj_level": "B",
-      "lastMissCount": 81,
-      "bestMissCount": 81,
-      "artist": "BEMANI Sound Team \"PHQUASE\"",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1313,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 81,
+      "lastMissCount": 81,
+      "artist": "BEMANI Sound Team \"PHQUASE\""
     },
     {
       "title": "waxing and wanding",
@@ -12861,8 +12905,8 @@
       "great": "332",
       "dj_level": "C",
       "bestExScore": 1214,
-      "lastMissCount": 70,
       "bestMissCount": 70,
+      "lastMissCount": 70,
       "artist": "Amuro vs Killer"
     },
     {
@@ -14192,8 +14236,8 @@
       "great": "289",
       "dj_level": "B",
       "bestExScore": 1125,
-      "lastMissCount": 61,
       "bestMissCount": 61,
+      "lastMissCount": 61,
       "artist": "dj TAKA with NAOKI"
     },
     {
@@ -14305,10 +14349,10 @@
       "pgreat": "507",
       "great": "369",
       "dj_level": "C",
-      "lastMissCount": 117,
+      "bestExScore": 1383,
       "bestMissCount": 117,
-      "artist": "Another Infinity",
-      "bestExScore": 1383
+      "lastMissCount": 117,
+      "artist": "Another Infinity"
     },
     {
       "title": "A Certified Rave Moment",
@@ -15439,11 +15483,11 @@
       "pgreat": "577",
       "great": "424",
       "dj_level": "B",
-      "lastMissCount": 142,
-      "bestMissCount": 142,
-      "artist": "Maozon",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1578,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 142,
+      "lastMissCount": 142,
+      "artist": "Maozon"
     },
     {
       "title": "KAMAITACHI",
@@ -15675,10 +15719,10 @@
       "pgreat": "603",
       "great": "465",
       "dj_level": "C",
-      "lastMissCount": 186,
+      "bestExScore": 1671,
       "bestMissCount": 186,
-      "artist": "nora2r × まろん feat. 和鳴るせ",
-      "bestExScore": 1671
+      "lastMissCount": 186,
+      "artist": "nora2r × まろん feat. 和鳴るせ"
     },
     {
       "title": "NEW SENSATION -もう、あなたしか見えない-",
@@ -16067,11 +16111,11 @@
       "pgreat": "558",
       "great": "419",
       "dj_level": "C",
-      "lastMissCount": 121,
-      "bestMissCount": 121,
-      "artist": "Zektbach",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1535,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 121,
+      "lastMissCount": 121,
+      "artist": "Zektbach"
     },
     {
       "title": "Raspberry Potion (feat.あれたん & ぎゃるのしん☆)",
@@ -16806,11 +16850,11 @@
       "pgreat": "586",
       "great": "425",
       "dj_level": "C",
-      "lastMissCount": 127,
-      "bestMissCount": 127,
-      "artist": "Tatsh",
+      "baselineLamp": "UNKNOWN",
       "bestExScore": 1597,
-      "baselineLamp": "UNKNOWN"
+      "bestMissCount": 127,
+      "lastMissCount": 127,
+      "artist": "Tatsh"
     },
     {
       "title": "Ypsilon",
@@ -42371,6 +42415,94 @@
       "pgreat": 504,
       "great": 314,
       "djLevel": "B"
+    },
+    {
+      "id": "eamu-bp-20261231-9b3d8e94cc7e",
+      "title": "Fly Above",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-31",
+      "knownAsOf": "2026-12-31",
+      "datePrecision": "knownAsOf",
+      "lamp": "HARD_UNVERIFIED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-31 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 8,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-30T18:51:27.234551+00:00",
+      "exScore": 1424,
+      "pgreat": 561,
+      "great": 302,
+      "djLevel": "A"
+    },
+    {
+      "id": "eamu-bp-20261231-d3a395c44c4a",
+      "title": "G59",
+      "difficulty": "H",
+      "level": 10,
+      "date": "2026-12-31",
+      "knownAsOf": "2026-12-31",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-31 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 77,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-30T18:51:27.234623+00:00",
+      "exScore": 1406,
+      "pgreat": 532,
+      "great": 342,
+      "djLevel": "B"
+    },
+    {
+      "id": "eamu-bp-20261231-5cefb69ce440",
+      "title": "GRADIUS -FULL SPEED-",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-31",
+      "knownAsOf": "2026-12-31",
+      "datePrecision": "knownAsOf",
+      "lamp": "FAILED",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-31 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 84,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-30T18:51:27.234664+00:00",
+      "exScore": 1071,
+      "pgreat": 379,
+      "great": 313,
+      "djLevel": "C"
+    },
+    {
+      "id": "eamu-bp-20261231-812d57d71232",
+      "title": "Geirskogul",
+      "difficulty": "A",
+      "level": 10,
+      "date": "2026-12-31",
+      "knownAsOf": "2026-12-31",
+      "datePrecision": "knownAsOf",
+      "lamp": "EASY",
+      "option": "不明",
+      "plays": 1,
+      "source": "e-amusement-detail",
+      "dateSource": "e-amusement 楽曲詳細ページでミスカウントを確認（確認日時点のベスト記録）",
+      "memo": "2026-12-31 に楽曲詳細ページで確認したミスカウント。プレー日は未確定。",
+      "bp": 60,
+      "bpRule": "badPoor",
+      "createdAt": "2026-12-30T18:51:27.234699+00:00",
+      "exScore": 1449,
+      "pgreat": 567,
+      "great": 315,
+      "djLevel": "B"
     }
   ],
   "baselineAsOf": "2026-11-04",
@@ -42662,5 +42794,5 @@
       "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-30.b0e702acf313"
+  "dataVersion": "2026-12-31.489252e9ce60"
 }
