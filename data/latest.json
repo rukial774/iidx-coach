@@ -42792,7 +42792,18 @@
       "scratchNotes": 1860,
       "totalNotes": 29077,
       "source": "筐体マイアクティビティ（基本データ）"
+    },
+    {
+      "date": "2026-12-31",
+      "plays": 20,
+      "playTime": "0:41:27",
+      "clearUpdates": 12,
+      "scoreUpdates": 21,
+      "keyNotes": 20758,
+      "scratchNotes": 1240,
+      "totalNotes": 21998,
+      "source": "筐体マイアクティビティ（基本データ）"
     }
   ],
-  "dataVersion": "2026-12-31.489252e9ce60"
+  "dataVersion": "2026-12-31.9faaa80df4db"
 }
